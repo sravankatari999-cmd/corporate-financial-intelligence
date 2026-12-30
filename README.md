@@ -65,6 +65,34 @@ Update local data source paths if refreshing the data.
 
 ## Data Disclaimer
 
+## Dashboard Previews
+
+### 1. Executive Summary
+
+![Executive Summary](1%20Executive%20Summary.png)
+
+### 2. Revenue & Profitability Analysis
+
+![Revenue and Profitability](2%20Revenue%20%26%20Profitability.png)
+
+### 3. Budget & Cost Analysis
+
+![Budget and Cost Analysis](3%20Budget%20%26%20Cost%20Analysis.png)
+
+### 4. Cash Flow Analysis
+
+![Cash Flow Analysis](4%20Cash%20Flow%20Analysis.png)
+
+## Data Model
+
+![Data Model 1](Data%20Model%20Screenshot%20%281%29.png)
+
+![Data Model 2](Data%20Model%20Screenshot%20%282%29.png)
+
+## Download the Power BI Report
+
+[Download PBIX file](Corporate%20Financial%20Intelligence.pbix)
+
 All financial data is synthetic and was created
 for educational and portfolio purposes.
 
