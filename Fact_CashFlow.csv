@@ -1,0 +1,1945 @@
+CashFlowID,DateKey,RegionKey,CashFlowGroup,CashFlowLine,AmountGBP
+1,20230101,1,Operating,Customer receipts,618224.47
+2,20230101,1,Operating,Supplier payments,-291021.80
+3,20230101,1,Operating,Operating expense payments,-97485.87
+4,20230101,1,Operating,Interest paid,-2652.00
+5,20230101,1,Operating,Tax paid,-19420.01
+6,20230101,1,Investing,Capital expenditure,-9498.71
+7,20230101,1,Financing,Debt proceeds,0.00
+8,20230101,1,Financing,Debt principal repayments,-4217.01
+9,20230101,1,Financing,Dividends paid,0.00
+10,20230101,2,Operating,Customer receipts,236443.29
+11,20230101,2,Operating,Supplier payments,-129586.26
+12,20230101,2,Operating,Operating expense payments,-38476.34
+13,20230101,2,Operating,Interest paid,-702.00
+14,20230101,2,Operating,Tax paid,-10013.31
+15,20230101,2,Investing,Capital expenditure,-4020.48
+16,20230101,2,Financing,Debt proceeds,0.00
+17,20230101,2,Financing,Debt principal repayments,-1728.64
+18,20230101,2,Financing,Dividends paid,0.00
+19,20230101,3,Operating,Customer receipts,256853.31
+20,20230101,3,Operating,Supplier payments,-126759.63
+21,20230101,3,Operating,Operating expense payments,-42040.28
+22,20230101,3,Operating,Interest paid,-1014.00
+23,20230101,3,Operating,Tax paid,-8365.01
+24,20230101,3,Investing,Capital expenditure,-4055.45
+25,20230101,3,Financing,Debt proceeds,0.00
+26,20230101,3,Financing,Debt principal repayments,-2126.78
+27,20230101,3,Financing,Dividends paid,0.00
+28,20230101,4,Operating,Customer receipts,357409.34
+29,20230101,4,Operating,Supplier payments,-186009.31
+30,20230101,4,Operating,Operating expense payments,-59328.50
+31,20230101,4,Operating,Interest paid,-1248.00
+32,20230101,4,Operating,Tax paid,-12923.81
+33,20230101,4,Investing,Capital expenditure,-5845.43
+34,20230101,4,Financing,Debt proceeds,0.00
+35,20230101,4,Financing,Debt principal repayments,-2425.38
+36,20230101,4,Financing,Dividends paid,0.00
+37,20230101,5,Operating,Customer receipts,430119.80
+38,20230101,5,Operating,Supplier payments,-234019.18
+39,20230101,5,Operating,Operating expense payments,-73748.46
+40,20230101,5,Operating,Interest paid,-1560.00
+41,20230101,5,Operating,Tax paid,-16945.99
+42,20230101,5,Investing,Capital expenditure,-7387.02
+43,20230101,5,Financing,Debt proceeds,0.00
+44,20230101,5,Financing,Debt principal repayments,-2823.52
+45,20230101,5,Financing,Dividends paid,0.00
+46,20230101,6,Operating,Customer receipts,197743.01
+47,20230101,6,Operating,Supplier payments,-118714.14
+48,20230101,6,Operating,Operating expense payments,-36001.61
+49,20230101,6,Operating,Interest paid,-624.00
+50,20230101,6,Operating,Tax paid,-7016.08
+51,20230101,6,Investing,Capital expenditure,-3518.85
+52,20230101,6,Financing,Debt proceeds,0.00
+53,20230101,6,Financing,Debt principal repayments,-1629.11
+54,20230101,6,Financing,Dividends paid,0.00
+55,20230201,1,Operating,Customer receipts,610488.90
+56,20230201,1,Operating,Supplier payments,-355669.40
+57,20230201,1,Operating,Operating expense payments,-114659.02
+58,20230201,1,Operating,Interest paid,-2626.70
+59,20230201,1,Operating,Tax paid,-23344.48
+60,20230201,1,Investing,Capital expenditure,-21800.05
+61,20230201,1,Financing,Debt proceeds,0.00
+62,20230201,1,Financing,Debt principal repayments,-4399.93
+63,20230201,1,Financing,Dividends paid,0.00
+64,20230201,2,Operating,Customer receipts,213522.55
+65,20230201,2,Operating,Supplier payments,-126322.89
+66,20230201,2,Operating,Operating expense payments,-38369.28
+67,20230201,2,Operating,Interest paid,-691.63
+68,20230201,2,Operating,Tax paid,-8495.74
+69,20230201,2,Investing,Capital expenditure,-7421.84
+70,20230201,2,Financing,Debt proceeds,0.00
+71,20230201,2,Financing,Debt principal repayments,-1777.06
+72,20230201,2,Financing,Dividends paid,0.00
+73,20230201,3,Operating,Customer receipts,253043.47
+74,20230201,3,Operating,Supplier payments,-147261.28
+75,20230201,3,Operating,Operating expense payments,-48327.17
+76,20230201,3,Operating,Interest paid,-1001.24
+77,20230201,3,Operating,Tax paid,-9911.29
+78,20230201,3,Investing,Capital expenditure,-9001.60
+79,20230201,3,Financing,Debt proceeds,0.00
+80,20230201,3,Financing,Debt principal repayments,-2196.72
+81,20230201,3,Financing,Dividends paid,0.00
+82,20230201,4,Operating,Customer receipts,309656.84
+83,20230201,4,Operating,Supplier payments,-181226.96
+84,20230201,4,Operating,Operating expense payments,-55991.54
+85,20230201,4,Operating,Interest paid,-1233.45
+86,20230201,4,Operating,Tax paid,-11087.54
+87,20230201,4,Investing,Capital expenditure,-10759.07
+88,20230201,4,Financing,Debt proceeds,0.00
+89,20230201,4,Financing,Debt principal repayments,-2511.47
+90,20230201,4,Financing,Dividends paid,0.00
+91,20230201,5,Operating,Customer receipts,374199.87
+92,20230201,5,Operating,Supplier payments,-210798.11
+93,20230201,5,Operating,Operating expense payments,-64945.51
+94,20230201,5,Operating,Interest paid,-1543.06
+95,20230201,5,Operating,Tax paid,-14319.97
+96,20230201,5,Investing,Capital expenditure,-12818.95
+97,20230201,5,Financing,Debt proceeds,0.00
+98,20230201,5,Financing,Debt principal repayments,-2931.13
+99,20230201,5,Financing,Dividends paid,0.00
+100,20230201,6,Operating,Customer receipts,207717.65
+101,20230201,6,Operating,Supplier payments,-123400.61
+102,20230201,6,Operating,Operating expense payments,-39339.19
+103,20230201,6,Operating,Interest paid,-614.23
+104,20230201,6,Operating,Tax paid,-8986.70
+105,20230201,6,Investing,Capital expenditure,-7364.05
+106,20230201,6,Financing,Debt proceeds,0.00
+107,20230201,6,Financing,Debt principal repayments,-1672.15
+108,20230201,6,Financing,Dividends paid,0.00
+109,20230301,1,Operating,Customer receipts,639850.44
+110,20230301,1,Operating,Supplier payments,-410361.76
+111,20230301,1,Operating,Operating expense payments,-118644.12
+112,20230301,1,Operating,Interest paid,-2600.30
+113,20230301,1,Operating,Tax paid,-24683.57
+114,20230301,1,Investing,Capital expenditure,-11563.01
+115,20230301,1,Financing,Debt proceeds,0.00
+116,20230301,1,Financing,Debt principal repayments,-4994.45
+117,20230301,1,Financing,Dividends paid,0.00
+118,20230301,2,Operating,Customer receipts,237326.75
+119,20230301,2,Operating,Supplier payments,-152770.30
+120,20230301,2,Operating,Operating expense payments,-45140.46
+121,20230301,2,Operating,Interest paid,-680.97
+122,20230301,2,Operating,Tax paid,-9353.70
+123,20230301,2,Investing,Capital expenditure,-4339.86
+124,20230301,2,Financing,Debt proceeds,0.00
+125,20230301,2,Financing,Debt principal repayments,-1934.44
+126,20230301,2,Financing,Dividends paid,0.00
+127,20230301,3,Operating,Customer receipts,338890.34
+128,20230301,3,Operating,Supplier payments,-228547.51
+129,20230301,3,Operating,Operating expense payments,-62498.28
+130,20230301,3,Operating,Interest paid,-988.06
+131,20230301,3,Operating,Tax paid,-13930.09
+132,20230301,3,Investing,Capital expenditure,-6319.78
+133,20230301,3,Financing,Debt proceeds,0.00
+134,20230301,3,Financing,Debt principal repayments,-2424.04
+135,20230301,3,Financing,Dividends paid,0.00
+136,20230301,4,Operating,Customer receipts,350590.00
+137,20230301,4,Operating,Supplier payments,-223010.94
+138,20230301,4,Operating,Operating expense payments,-65056.93
+139,20230301,4,Operating,Interest paid,-1218.38
+140,20230301,4,Operating,Tax paid,-14776.87
+141,20230301,4,Investing,Capital expenditure,-6426.78
+142,20230301,4,Financing,Debt proceeds,0.00
+143,20230301,4,Financing,Debt principal repayments,-2791.24
+144,20230301,4,Financing,Dividends paid,0.00
+145,20230301,5,Operating,Customer receipts,401959.72
+146,20230301,5,Operating,Supplier payments,-259024.67
+147,20230301,5,Operating,Operating expense payments,-73657.35
+148,20230301,5,Operating,Interest paid,-1525.47
+149,20230301,5,Operating,Tax paid,-16016.79
+150,20230301,5,Investing,Capital expenditure,-7376.35
+151,20230301,5,Financing,Debt proceeds,0.00
+152,20230301,5,Financing,Debt principal repayments,-3280.84
+153,20230301,5,Financing,Dividends paid,0.00
+154,20230301,6,Operating,Customer receipts,225953.63
+155,20230301,6,Operating,Supplier payments,-147228.24
+156,20230301,6,Operating,Operating expense payments,-43329.12
+157,20230301,6,Operating,Interest paid,-604.19
+158,20230301,6,Operating,Tax paid,-8552.09
+159,20230301,6,Investing,Capital expenditure,-4128.62
+160,20230301,6,Financing,Debt proceeds,0.00
+161,20230301,6,Financing,Debt principal repayments,-1812.04
+162,20230301,6,Financing,Dividends paid,0.00
+163,20230401,1,Operating,Customer receipts,666134.39
+164,20230401,1,Operating,Supplier payments,-430066.75
+165,20230401,1,Operating,Operating expense payments,-123935.28
+166,20230401,1,Operating,Interest paid,-2570.33
+167,20230401,1,Operating,Tax paid,-24380.58
+168,20230401,1,Investing,Capital expenditure,-12054.28
+169,20230401,1,Financing,Debt proceeds,0.00
+170,20230401,1,Financing,Debt principal repayments,-5131.65
+171,20230401,1,Financing,Dividends paid,0.00
+172,20230401,2,Operating,Customer receipts,262355.55
+173,20230401,2,Operating,Supplier payments,-170653.49
+174,20230401,2,Operating,Operating expense payments,-47915.74
+175,20230401,2,Operating,Interest paid,-669.36
+176,20230401,2,Operating,Tax paid,-10639.58
+177,20230401,2,Investing,Capital expenditure,-4779.56
+178,20230401,2,Financing,Debt proceeds,0.00
+179,20230401,2,Financing,Debt principal repayments,-1970.75
+180,20230401,2,Financing,Dividends paid,0.00
+181,20230401,3,Operating,Customer receipts,308161.20
+182,20230401,3,Operating,Supplier payments,-196020.39
+183,20230401,3,Operating,Operating expense payments,-54398.36
+184,20230401,3,Operating,Interest paid,-973.51
+185,20230401,3,Operating,Tax paid,-11588.62
+186,20230401,3,Investing,Capital expenditure,-5431.41
+187,20230401,3,Financing,Debt proceeds,0.00
+188,20230401,3,Financing,Debt principal repayments,-2476.50
+189,20230401,3,Financing,Dividends paid,0.00
+190,20230401,4,Operating,Customer receipts,380625.57
+191,20230401,4,Operating,Supplier payments,-246762.48
+192,20230401,4,Operating,Operating expense payments,-68737.35
+193,20230401,4,Operating,Interest paid,-1201.63
+194,20230401,4,Operating,Tax paid,-15257.28
+195,20230401,4,Investing,Capital expenditure,-6914.69
+196,20230401,4,Financing,Debt proceeds,0.00
+197,20230401,4,Financing,Debt principal repayments,-2855.80
+198,20230401,4,Financing,Dividends paid,0.00
+199,20230401,5,Operating,Customer receipts,426767.78
+200,20230401,5,Operating,Supplier payments,-279870.64
+201,20230401,5,Operating,Operating expense payments,-77269.05
+202,20230401,5,Operating,Interest paid,-1505.79
+203,20230401,5,Operating,Tax paid,-16024.35
+204,20230401,5,Investing,Capital expenditure,-7748.87
+205,20230401,5,Financing,Debt proceeds,0.00
+206,20230401,5,Financing,Debt principal repayments,-3361.55
+207,20230401,5,Financing,Dividends paid,0.00
+208,20230401,6,Operating,Customer receipts,209527.95
+209,20230401,6,Operating,Supplier payments,-131231.84
+210,20230401,6,Operating,Operating expense payments,-38187.26
+211,20230401,6,Operating,Interest paid,-593.32
+212,20230401,6,Operating,Tax paid,-7709.93
+213,20230401,6,Investing,Capital expenditure,-3693.11
+214,20230401,6,Financing,Debt proceeds,0.00
+215,20230401,6,Financing,Debt principal repayments,-1844.32
+216,20230401,6,Financing,Dividends paid,0.00
+217,20230501,1,Operating,Customer receipts,674606.28
+218,20230501,1,Operating,Supplier payments,-428894.42
+219,20230501,1,Operating,Operating expense payments,-126875.44
+220,20230501,1,Operating,Interest paid,-2539.54
+221,20230501,1,Operating,Tax paid,-25236.35
+222,20230501,1,Investing,Capital expenditure,-12156.16
+223,20230501,1,Financing,Debt proceeds,0.00
+224,20230501,1,Financing,Debt principal repayments,-5360.31
+225,20230501,1,Financing,Dividends paid,-12673.04
+226,20230501,2,Operating,Customer receipts,241983.56
+227,20230501,2,Operating,Supplier payments,-152642.67
+228,20230501,2,Operating,Operating expense payments,-45189.30
+229,20230501,2,Operating,Interest paid,-657.53
+230,20230501,2,Operating,Tax paid,-8727.17
+231,20230501,2,Investing,Capital expenditure,-4292.37
+232,20230501,2,Financing,Debt proceeds,0.00
+233,20230501,2,Financing,Debt principal repayments,-2031.28
+234,20230501,2,Financing,Dividends paid,-4382.55
+235,20230501,3,Operating,Customer receipts,293248.78
+236,20230501,3,Operating,Supplier payments,-181612.58
+237,20230501,3,Operating,Operating expense payments,-53575.76
+238,20230501,3,Operating,Interest paid,-958.66
+239,20230501,3,Operating,Tax paid,-11312.15
+240,20230501,3,Investing,Capital expenditure,-5255.63
+241,20230501,3,Financing,Debt proceeds,0.00
+242,20230501,3,Financing,Debt principal repayments,-2563.93
+243,20230501,3,Financing,Dividends paid,-5680.67
+244,20230501,4,Operating,Customer receipts,349000.01
+245,20230501,4,Operating,Supplier payments,-216439.19
+246,20230501,4,Operating,Operating expense payments,-62647.65
+247,20230501,4,Operating,Interest paid,-1184.50
+248,20230501,4,Operating,Tax paid,-13660.23
+249,20230501,4,Investing,Capital expenditure,-6187.46
+250,20230501,4,Financing,Debt proceeds,0.00
+251,20230501,4,Financing,Debt principal repayments,-2963.41
+252,20230501,4,Financing,Dividends paid,-6859.81
+253,20230501,5,Operating,Customer receipts,445716.83
+254,20230501,5,Operating,Supplier payments,-285116.11
+255,20230501,5,Operating,Operating expense payments,-80684.21
+256,20230501,5,Operating,Interest paid,-1485.62
+257,20230501,5,Operating,Tax paid,-17967.80
+258,20230501,5,Investing,Capital expenditure,-8083.06
+259,20230501,5,Financing,Debt proceeds,0.00
+260,20230501,5,Financing,Debt principal repayments,-3496.05
+261,20230501,5,Financing,Dividends paid,-9022.96
+262,20230501,6,Operating,Customer receipts,221755.53
+263,20230501,6,Operating,Supplier payments,-141276.79
+264,20230501,6,Operating,Operating expense payments,-40386.32
+265,20230501,6,Operating,Interest paid,-582.25
+266,20230501,6,Operating,Tax paid,-9250.38
+267,20230501,6,Investing,Capital expenditure,-4057.12
+268,20230501,6,Financing,Debt proceeds,0.00
+269,20230501,6,Financing,Debt principal repayments,-1898.12
+270,20230501,6,Financing,Dividends paid,-4645.30
+271,20230601,1,Operating,Customer receipts,718919.24
+272,20230601,1,Operating,Supplier payments,-466314.71
+273,20230601,1,Operating,Operating expense payments,-133834.00
+274,20230601,1,Operating,Interest paid,-2507.38
+275,20230601,1,Operating,Tax paid,-26557.58
+276,20230601,1,Investing,Capital expenditure,-13057.75
+277,20230601,1,Financing,Debt proceeds,0.00
+278,20230601,1,Financing,Debt principal repayments,-5497.50
+279,20230601,1,Financing,Dividends paid,0.00
+280,20230601,2,Operating,Customer receipts,278646.91
+281,20230601,2,Operating,Supplier payments,-178649.01
+282,20230601,2,Operating,Operating expense payments,-50444.35
+283,20230601,2,Operating,Interest paid,-645.35
+284,20230601,2,Operating,Tax paid,-12065.63
+285,20230601,2,Investing,Capital expenditure,-5123.72
+286,20230601,2,Financing,Debt proceeds,0.00
+287,20230601,2,Financing,Debt principal repayments,-2067.60
+288,20230601,2,Financing,Dividends paid,0.00
+289,20230601,3,Operating,Customer receipts,304009.75
+290,20230601,3,Operating,Supplier payments,-190791.36
+291,20230601,3,Operating,Operating expense payments,-57630.71
+292,20230601,3,Operating,Interest paid,-943.27
+293,20230601,3,Operating,Tax paid,-12083.54
+294,20230601,3,Investing,Capital expenditure,-5504.53
+295,20230601,3,Financing,Debt proceeds,0.00
+296,20230601,3,Financing,Debt principal repayments,-2616.38
+297,20230601,3,Financing,Dividends paid,0.00
+298,20230601,4,Operating,Customer receipts,378051.45
+299,20230601,4,Operating,Supplier payments,-244292.25
+300,20230601,4,Operating,Operating expense payments,-70855.14
+301,20230601,4,Operating,Interest paid,-1166.72
+302,20230601,4,Operating,Tax paid,-14191.58
+303,20230601,4,Investing,Capital expenditure,-6897.19
+304,20230601,4,Financing,Debt proceeds,0.00
+305,20230601,4,Financing,Debt principal repayments,-3027.97
+306,20230601,4,Financing,Dividends paid,0.00
+307,20230601,5,Operating,Customer receipts,483645.61
+308,20230601,5,Operating,Supplier payments,-319578.58
+309,20230601,5,Operating,Operating expense payments,-93141.51
+310,20230601,5,Operating,Interest paid,-1464.64
+311,20230601,5,Operating,Tax paid,-17015.36
+312,20230601,5,Investing,Capital expenditure,-8842.28
+313,20230601,5,Financing,Debt proceeds,0.00
+314,20230601,5,Financing,Debt principal repayments,-3576.76
+315,20230601,5,Financing,Dividends paid,0.00
+316,20230601,6,Operating,Customer receipts,281440.86
+317,20230601,6,Operating,Supplier payments,-187940.68
+318,20230601,6,Operating,Operating expense payments,-54294.66
+319,20230601,6,Operating,Interest paid,-570.87
+320,20230601,6,Operating,Tax paid,-11955.27
+321,20230601,6,Investing,Capital expenditure,-5287.38
+322,20230601,6,Financing,Debt proceeds,0.00
+323,20230601,6,Financing,Debt principal repayments,-1930.40
+324,20230601,6,Financing,Dividends paid,0.00
+325,20230701,1,Operating,Customer receipts,724036.59
+326,20230701,1,Operating,Supplier payments,-467959.97
+327,20230701,1,Operating,Operating expense payments,-135150.20
+328,20230701,1,Operating,Interest paid,-2474.39
+329,20230701,1,Operating,Tax paid,-25789.49
+330,20230701,1,Investing,Capital expenditure,-13028.91
+331,20230701,1,Financing,Debt proceeds,0.00
+332,20230701,1,Financing,Debt principal repayments,-5588.97
+333,20230701,1,Financing,Dividends paid,0.00
+334,20230701,2,Operating,Customer receipts,272028.49
+335,20230701,2,Operating,Supplier payments,-173199.66
+336,20230701,2,Operating,Operating expense payments,-49549.06
+337,20230701,2,Operating,Interest paid,-632.94
+338,20230701,2,Operating,Tax paid,-10589.86
+339,20230701,2,Investing,Capital expenditure,-4862.56
+340,20230701,2,Financing,Debt proceeds,0.00
+341,20230701,2,Financing,Debt principal repayments,-2091.81
+342,20230701,2,Financing,Dividends paid,0.00
+343,20230701,3,Operating,Customer receipts,328425.61
+344,20230701,3,Operating,Supplier payments,-211761.74
+345,20230701,3,Operating,Operating expense payments,-62292.21
+346,20230701,3,Operating,Interest paid,-927.57
+347,20230701,3,Operating,Tax paid,-12603.10
+348,20230701,3,Investing,Capital expenditure,-5972.50
+349,20230701,3,Financing,Debt proceeds,0.00
+350,20230701,3,Financing,Debt principal repayments,-2651.35
+351,20230701,3,Financing,Dividends paid,0.00
+352,20230701,4,Operating,Customer receipts,339465.87
+353,20230701,4,Operating,Supplier payments,-208871.80
+354,20230701,4,Operating,Operating expense payments,-62005.22
+355,20230701,4,Operating,Interest paid,-1148.55
+356,20230701,4,Operating,Tax paid,-13089.63
+357,20230701,4,Investing,Capital expenditure,-5992.82
+358,20230701,4,Financing,Debt proceeds,0.00
+359,20230701,4,Financing,Debt principal repayments,-3071.01
+360,20230701,4,Financing,Dividends paid,0.00
+361,20230701,5,Operating,Customer receipts,446831.68
+362,20230701,5,Operating,Supplier payments,-279049.70
+363,20230701,5,Operating,Operating expense payments,-80251.19
+364,20230701,5,Operating,Interest paid,-1443.18
+365,20230701,5,Operating,Tax paid,-16455.69
+366,20230701,5,Investing,Capital expenditure,-7867.51
+367,20230701,5,Financing,Debt proceeds,0.00
+368,20230701,5,Financing,Debt principal repayments,-3630.56
+369,20230701,5,Financing,Dividends paid,0.00
+370,20230701,6,Operating,Customer receipts,258482.34
+371,20230701,6,Operating,Supplier payments,-158538.94
+372,20230701,6,Operating,Operating expense payments,-45379.84
+373,20230701,6,Operating,Interest paid,-559.28
+374,20230701,6,Operating,Tax paid,-10591.08
+375,20230701,6,Investing,Capital expenditure,-4513.36
+376,20230701,6,Financing,Debt proceeds,0.00
+377,20230701,6,Financing,Debt principal repayments,-1951.92
+378,20230701,6,Financing,Dividends paid,0.00
+379,20230801,1,Operating,Customer receipts,624574.50
+380,20230801,1,Operating,Supplier payments,-442825.89
+381,20230801,1,Operating,Operating expense payments,-115407.68
+382,20230801,1,Operating,Interest paid,-2440.86
+383,20230801,1,Operating,Tax paid,-23554.88
+384,20230801,1,Investing,Capital expenditure,-21341.02
+385,20230801,1,Financing,Debt proceeds,0.00
+386,20230801,1,Financing,Debt principal repayments,-5497.50
+387,20230801,1,Financing,Dividends paid,0.00
+388,20230801,2,Operating,Customer receipts,256443.61
+389,20230801,2,Operating,Supplier payments,-190312.80
+390,20230801,2,Operating,Operating expense payments,-45628.77
+391,20230801,2,Operating,Interest paid,-620.39
+392,20230801,2,Operating,Tax paid,-9876.76
+393,20230801,2,Investing,Capital expenditure,-8903.88
+394,20230801,2,Financing,Debt proceeds,0.00
+395,20230801,2,Financing,Debt principal repayments,-2067.60
+396,20230801,2,Financing,Dividends paid,0.00
+397,20230801,3,Operating,Customer receipts,328574.12
+398,20230801,3,Operating,Supplier payments,-242093.14
+399,20230801,3,Operating,Operating expense payments,-61660.20
+400,20230801,3,Operating,Interest paid,-911.67
+401,20230801,3,Operating,Tax paid,-13183.20
+402,20230801,3,Investing,Capital expenditure,-11483.20
+403,20230801,3,Financing,Debt proceeds,0.00
+404,20230801,3,Financing,Debt principal repayments,-2616.38
+405,20230801,3,Financing,Dividends paid,0.00
+406,20230801,4,Operating,Customer receipts,388117.85
+407,20230801,4,Operating,Supplier payments,-292370.36
+408,20230801,4,Operating,Operating expense payments,-71548.82
+409,20230801,4,Operating,Interest paid,-1130.12
+410,20230801,4,Operating,Tax paid,-16120.38
+411,20230801,4,Investing,Capital expenditure,-13872.73
+412,20230801,4,Financing,Debt proceeds,0.00
+413,20230801,4,Financing,Debt principal repayments,-3027.97
+414,20230801,4,Financing,Dividends paid,0.00
+415,20230801,5,Operating,Customer receipts,401249.06
+416,20230801,5,Operating,Supplier payments,-286406.68
+417,20230801,5,Operating,Operating expense payments,-72759.87
+418,20230801,5,Operating,Interest paid,-1421.40
+419,20230801,5,Operating,Tax paid,-15197.06
+420,20230801,5,Investing,Capital expenditure,-13768.40
+421,20230801,5,Financing,Debt proceeds,0.00
+422,20230801,5,Financing,Debt principal repayments,-3576.76
+423,20230801,5,Financing,Dividends paid,0.00
+424,20230801,6,Operating,Customer receipts,225497.43
+425,20230801,6,Operating,Supplier payments,-159753.37
+426,20230801,6,Operating,Operating expense payments,-40321.67
+427,20230801,6,Operating,Interest paid,-547.57
+428,20230801,6,Operating,Tax paid,-8779.53
+429,20230801,6,Investing,Capital expenditure,-7698.46
+430,20230801,6,Financing,Debt proceeds,0.00
+431,20230801,6,Financing,Debt principal repayments,-1930.40
+432,20230801,6,Financing,Dividends paid,0.00
+433,20230901,1,Operating,Customer receipts,635724.65
+434,20230901,1,Operating,Supplier payments,-418355.97
+435,20230901,1,Operating,Operating expense payments,-117778.37
+436,20230901,1,Operating,Interest paid,-2407.88
+437,20230901,1,Operating,Tax paid,-25123.62
+438,20230901,1,Investing,Capital expenditure,-11512.92
+439,20230901,1,Financing,Debt proceeds,0.00
+440,20230901,1,Financing,Debt principal repayments,-5223.11
+441,20230901,1,Financing,Dividends paid,0.00
+442,20230901,2,Operating,Customer receipts,262371.21
+443,20230901,2,Operating,Supplier payments,-175233.99
+444,20230901,2,Operating,Operating expense payments,-49300.84
+445,20230901,2,Operating,Interest paid,-607.98
+446,20230901,2,Operating,Tax paid,-10235.88
+447,20230901,2,Investing,Capital expenditure,-4744.13
+448,20230901,2,Financing,Debt proceeds,0.00
+449,20230901,2,Financing,Debt principal repayments,-1994.96
+450,20230901,2,Financing,Dividends paid,0.00
+451,20230901,3,Operating,Customer receipts,306658.42
+452,20230901,3,Operating,Supplier payments,-197643.14
+453,20230901,3,Operating,Operating expense payments,-55272.21
+454,20230901,3,Operating,Interest paid,-895.97
+455,20230901,3,Operating,Tax paid,-12189.02
+456,20230901,3,Investing,Capital expenditure,-5462.20
+457,20230901,3,Financing,Debt proceeds,0.00
+458,20230901,3,Financing,Debt principal repayments,-2511.47
+459,20230901,3,Financing,Dividends paid,0.00
+460,20230901,4,Operating,Customer receipts,380501.15
+461,20230901,4,Operating,Supplier payments,-250660.60
+462,20230901,4,Operating,Operating expense payments,-68912.44
+463,20230901,4,Operating,Interest paid,-1111.95
+464,20230901,4,Operating,Tax paid,-15332.84
+465,20230901,4,Investing,Capital expenditure,-6806.36
+466,20230901,4,Financing,Debt proceeds,0.00
+467,20230901,4,Financing,Debt principal repayments,-2898.85
+468,20230901,4,Financing,Dividends paid,0.00
+469,20230901,5,Operating,Customer receipts,434311.46
+470,20230901,5,Operating,Supplier payments,-292040.41
+471,20230901,5,Operating,Operating expense payments,-78119.85
+472,20230901,5,Operating,Interest paid,-1399.94
+473,20230901,5,Operating,Tax paid,-19078.61
+474,20230901,5,Investing,Capital expenditure,-7979.32
+475,20230901,5,Financing,Debt proceeds,0.00
+476,20230901,5,Financing,Debt principal repayments,-3415.35
+477,20230901,5,Financing,Dividends paid,0.00
+478,20230901,6,Operating,Customer receipts,246188.08
+479,20230901,6,Operating,Supplier payments,-169193.46
+480,20230901,6,Operating,Operating expense payments,-45985.96
+481,20230901,6,Operating,Interest paid,-535.99
+482,20230901,6,Operating,Tax paid,-10193.58
+483,20230901,6,Investing,Capital expenditure,-4535.03
+484,20230901,6,Financing,Debt proceeds,0.00
+485,20230901,6,Financing,Debt principal repayments,-1865.84
+486,20230901,6,Financing,Dividends paid,0.00
+487,20231001,1,Operating,Customer receipts,736650.92
+488,20231001,1,Operating,Supplier payments,-406980.64
+489,20231001,1,Operating,Operating expense payments,-137645.73
+490,20231001,1,Operating,Interest paid,-2376.54
+491,20231001,1,Operating,Tax paid,-29984.55
+492,20231001,1,Investing,Capital expenditure,-13520.73
+493,20231001,1,Financing,Debt proceeds,0.00
+494,20231001,1,Financing,Debt principal repayments,-5771.90
+495,20231001,1,Financing,Dividends paid,0.00
+496,20231001,2,Operating,Customer receipts,255750.74
+497,20231001,2,Operating,Supplier payments,-130267.49
+498,20231001,2,Operating,Operating expense payments,-44594.34
+499,20231001,2,Operating,Interest paid,-596.02
+500,20231001,2,Operating,Tax paid,-10833.32
+501,20231001,2,Investing,Capital expenditure,-4582.50
+502,20231001,2,Financing,Debt proceeds,0.00
+503,20231001,2,Financing,Debt principal repayments,-2140.23
+504,20231001,2,Financing,Dividends paid,0.00
+505,20231001,3,Operating,Customer receipts,341630.23
+506,20231001,3,Operating,Supplier payments,-187182.74
+507,20231001,3,Operating,Operating expense payments,-62506.54
+508,20231001,3,Operating,Interest paid,-880.90
+509,20231001,3,Operating,Tax paid,-13570.87
+510,20231001,3,Investing,Capital expenditure,-6252.02
+511,20231001,3,Financing,Debt proceeds,0.00
+512,20231001,3,Financing,Debt principal repayments,-2721.30
+513,20231001,3,Financing,Dividends paid,0.00
+514,20231001,4,Operating,Customer receipts,398605.14
+515,20231001,4,Operating,Supplier payments,-207835.59
+516,20231001,4,Operating,Operating expense payments,-74684.10
+517,20231001,4,Operating,Interest paid,-1094.56
+518,20231001,4,Operating,Tax paid,-16229.73
+519,20231001,4,Investing,Capital expenditure,-7229.96
+520,20231001,4,Financing,Debt proceeds,0.00
+521,20231001,4,Financing,Debt principal repayments,-3157.10
+522,20231001,4,Financing,Dividends paid,0.00
+523,20231001,5,Operating,Customer receipts,472129.59
+524,20231001,5,Operating,Supplier payments,-262254.97
+525,20231001,5,Operating,Operating expense payments,-89249.07
+526,20231001,5,Operating,Interest paid,-1379.44
+527,20231001,5,Operating,Tax paid,-17623.66
+528,20231001,5,Investing,Capital expenditure,-8612.26
+529,20231001,5,Financing,Debt proceeds,0.00
+530,20231001,5,Financing,Debt principal repayments,-3738.16
+531,20231001,5,Financing,Dividends paid,0.00
+532,20231001,6,Operating,Customer receipts,241444.39
+533,20231001,6,Operating,Supplier payments,-125131.16
+534,20231001,6,Operating,Operating expense payments,-44777.55
+535,20231001,6,Operating,Interest paid,-524.79
+536,20231001,6,Operating,Tax paid,-9321.58
+537,20231001,6,Investing,Capital expenditure,-4304.50
+538,20231001,6,Financing,Debt proceeds,0.00
+539,20231001,6,Financing,Debt principal repayments,-1994.96
+540,20231001,6,Financing,Dividends paid,0.00
+541,20231101,1,Operating,Customer receipts,868850.01
+542,20231101,1,Operating,Supplier payments,-608881.06
+543,20231101,1,Operating,Operating expense payments,-165033.48
+544,20231101,1,Operating,Interest paid,-2341.91
+545,20231101,1,Operating,Tax paid,-21473.61
+546,20231101,1,Investing,Capital expenditure,-15955.87
+547,20231101,1,Financing,Debt proceeds,0.00
+548,20231101,1,Financing,Debt principal repayments,-7230.73
+549,20231101,1,Financing,Dividends paid,-10783.49
+550,20231101,2,Operating,Customer receipts,301532.34
+551,20231101,2,Operating,Supplier payments,-205866.71
+552,20231101,2,Operating,Operating expense payments,-57037.57
+553,20231101,2,Operating,Interest paid,-583.17
+554,20231101,2,Operating,Tax paid,-8244.38
+555,20231101,2,Investing,Capital expenditure,-5553.86
+556,20231101,2,Financing,Debt proceeds,0.00
+557,20231101,2,Financing,Debt principal repayments,-2473.01
+558,20231101,2,Financing,Dividends paid,-4140.11
+559,20231101,3,Operating,Customer receipts,388130.23
+560,20231101,3,Operating,Supplier payments,-265466.46
+561,20231101,3,Operating,Operating expense payments,-70954.84
+562,20231101,3,Operating,Interest paid,-864.57
+563,20231101,3,Operating,Tax paid,-11124.49
+564,20231101,3,Investing,Capital expenditure,-7096.07
+565,20231101,3,Financing,Debt proceeds,0.00
+566,20231101,3,Financing,Debt principal repayments,-3234.24
+567,20231101,3,Financing,Dividends paid,-5586.43
+568,20231101,4,Operating,Customer receipts,475160.56
+569,20231101,4,Operating,Supplier payments,-330315.04
+570,20231101,4,Operating,Operating expense payments,-90651.51
+571,20231101,4,Operating,Interest paid,-1075.62
+572,20231101,4,Operating,Tax paid,-12154.52
+573,20231101,4,Investing,Capital expenditure,-8750.57
+574,20231101,4,Financing,Debt proceeds,0.00
+575,20231101,4,Financing,Debt principal repayments,-3805.17
+576,20231101,4,Financing,Dividends paid,-6103.68
+577,20231101,5,Operating,Customer receipts,535413.10
+578,20231101,5,Operating,Supplier payments,-369402.90
+579,20231101,5,Operating,Operating expense payments,-103620.11
+580,20231101,5,Operating,Interest paid,-1357.02
+581,20231101,5,Operating,Tax paid,-13749.42
+582,20231101,5,Investing,Capital expenditure,-9862.47
+583,20231101,5,Financing,Debt proceeds,0.00
+584,20231101,5,Financing,Debt principal repayments,-4566.40
+585,20231101,5,Financing,Dividends paid,-6904.60
+586,20231101,6,Operating,Customer receipts,243853.77
+587,20231101,6,Operating,Supplier payments,-161880.60
+588,20231101,6,Operating,Operating expense payments,-45232.58
+589,20231101,6,Operating,Interest paid,-512.82
+590,20231101,6,Operating,Tax paid,-6165.21
+591,20231101,6,Investing,Capital expenditure,-4408.00
+592,20231101,6,Financing,Debt proceeds,0.00
+593,20231101,6,Financing,Debt principal repayments,-2282.70
+594,20231101,6,Financing,Dividends paid,-3096.01
+595,20231201,1,Operating,Customer receipts,1019593.17
+596,20231201,1,Operating,Supplier payments,-743169.73
+597,20231201,1,Operating,Operating expense payments,-194361.58
+598,20231201,1,Operating,Interest paid,-2298.52
+599,20231201,1,Operating,Tax paid,-24910.10
+600,20231201,1,Investing,Capital expenditure,-18710.82
+601,20231201,1,Financing,Debt proceeds,0.00
+602,20231201,1,Financing,Debt principal repayments,-7940.40
+603,20231201,1,Financing,Dividends paid,0.00
+604,20231201,2,Operating,Customer receipts,355472.25
+605,20231201,2,Operating,Supplier payments,-258420.84
+606,20231201,2,Operating,Operating expense payments,-66368.94
+607,20231201,2,Operating,Interest paid,-568.34
+608,20231201,2,Operating,Tax paid,-9436.00
+609,20231201,2,Investing,Capital expenditure,-6524.71
+610,20231201,2,Financing,Debt proceeds,0.00
+611,20231201,2,Financing,Debt principal repayments,-2660.86
+612,20231201,2,Financing,Dividends paid,0.00
+613,20231201,3,Operating,Customer receipts,383667.98
+614,20231201,3,Operating,Supplier payments,-271478.43
+615,20231201,3,Operating,Operating expense payments,-71238.39
+616,20231201,3,Operating,Interest paid,-845.17
+617,20231201,3,Operating,Tax paid,-8905.08
+618,20231201,3,Investing,Capital expenditure,-6877.63
+619,20231201,3,Financing,Debt proceeds,0.00
+620,20231201,3,Financing,Debt principal repayments,-3505.59
+621,20231201,3,Financing,Dividends paid,0.00
+622,20231201,4,Operating,Customer receipts,522309.54
+623,20231201,4,Operating,Supplier payments,-381790.20
+624,20231201,4,Operating,Operating expense payments,-99265.55
+625,20231201,4,Operating,Interest paid,-1052.79
+626,20231201,4,Operating,Tax paid,-11547.99
+627,20231201,4,Investing,Capital expenditure,-9498.85
+628,20231201,4,Financing,Debt proceeds,0.00
+629,20231201,4,Financing,Debt principal repayments,-4139.13
+630,20231201,4,Financing,Dividends paid,0.00
+631,20231201,5,Operating,Customer receipts,629041.86
+632,20231201,5,Operating,Supplier payments,-460775.06
+633,20231201,5,Operating,Operating expense payments,-119247.34
+634,20231201,5,Operating,Interest paid,-1329.62
+635,20231201,5,Operating,Tax paid,-16067.18
+636,20231201,5,Investing,Capital expenditure,-11643.30
+637,20231201,5,Financing,Debt proceeds,0.00
+638,20231201,5,Financing,Debt principal repayments,-4983.86
+639,20231201,5,Financing,Dividends paid,0.00
+640,20231201,6,Operating,Customer receipts,281053.31
+641,20231201,6,Operating,Supplier payments,-203595.59
+642,20231201,6,Operating,Operating expense payments,-54124.47
+643,20231201,6,Operating,Interest paid,-499.13
+644,20231201,6,Operating,Tax paid,-7267.26
+645,20231201,6,Investing,Capital expenditure,-5201.85
+646,20231201,6,Financing,Debt proceeds,0.00
+647,20231201,6,Financing,Debt principal repayments,-2449.68
+648,20231201,6,Financing,Dividends paid,0.00
+649,20240101,1,Operating,Customer receipts,605031.57
+650,20240101,1,Operating,Supplier payments,-335583.61
+651,20240101,1,Operating,Operating expense payments,-99479.47
+652,20240101,1,Operating,Interest paid,-2250.88
+653,20240101,1,Operating,Tax paid,-18755.92
+654,20240101,1,Investing,Capital expenditure,-9722.02
+655,20240101,1,Financing,Debt proceeds,0.00
+656,20240101,1,Financing,Debt principal repayments,-4669.31
+657,20240101,1,Financing,Dividends paid,0.00
+658,20240101,2,Operating,Customer receipts,261468.30
+659,20240101,2,Operating,Supplier payments,-156238.84
+660,20240101,2,Operating,Operating expense payments,-43614.07
+661,20240101,2,Operating,Interest paid,-552.37
+662,20240101,2,Operating,Tax paid,-9516.74
+663,20240101,2,Investing,Capital expenditure,-4434.73
+664,20240101,2,Financing,Debt proceeds,0.00
+665,20240101,2,Financing,Debt principal repayments,-1863.68
+666,20240101,2,Financing,Dividends paid,0.00
+667,20240101,3,Operating,Customer receipts,289062.49
+668,20240101,3,Operating,Supplier payments,-172196.42
+669,20240101,3,Operating,Operating expense payments,-49941.57
+670,20240101,3,Operating,Interest paid,-824.13
+671,20240101,3,Operating,Tax paid,-9923.93
+672,20240101,3,Investing,Capital expenditure,-4952.91
+673,20240101,3,Financing,Debt proceeds,0.00
+674,20240101,3,Financing,Debt principal repayments,-2312.58
+675,20240101,3,Financing,Dividends paid,0.00
+676,20240101,4,Operating,Customer receipts,388099.47
+677,20240101,4,Operating,Supplier payments,-234744.65
+678,20240101,4,Operating,Operating expense payments,-67171.24
+679,20240101,4,Operating,Interest paid,-1027.95
+680,20240101,4,Operating,Tax paid,-12707.44
+681,20240101,4,Investing,Capital expenditure,-6610.28
+682,20240101,4,Financing,Debt proceeds,0.00
+683,20240101,4,Financing,Debt principal repayments,-2649.26
+684,20240101,4,Financing,Dividends paid,0.00
+685,20240101,5,Operating,Customer receipts,466518.68
+686,20240101,5,Operating,Supplier payments,-270683.41
+687,20240101,5,Operating,Operating expense payments,-75439.79
+688,20240101,5,Operating,Interest paid,-1299.71
+689,20240101,5,Operating,Tax paid,-16146.21
+690,20240101,5,Investing,Capital expenditure,-7684.81
+691,20240101,5,Financing,Debt proceeds,0.00
+692,20240101,5,Financing,Debt principal repayments,-3098.16
+693,20240101,5,Financing,Dividends paid,0.00
+694,20240101,6,Operating,Customer receipts,222333.68
+695,20240101,6,Operating,Supplier payments,-131779.91
+696,20240101,6,Operating,Operating expense payments,-38607.32
+697,20240101,6,Operating,Interest paid,-484.43
+698,20240101,6,Operating,Tax paid,-7640.76
+699,20240101,6,Investing,Capital expenditure,-3738.63
+700,20240101,6,Financing,Debt proceeds,0.00
+701,20240101,6,Financing,Debt principal repayments,-1751.45
+702,20240101,6,Financing,Dividends paid,0.00
+703,20240201,1,Operating,Customer receipts,617909.44
+704,20240201,1,Operating,Supplier payments,-380204.39
+705,20240201,1,Operating,Operating expense payments,-111247.12
+706,20240201,1,Operating,Interest paid,-2222.86
+707,20240201,1,Operating,Tax paid,-22388.84
+708,20240201,1,Investing,Capital expenditure,-22033.70
+709,20240201,1,Financing,Debt proceeds,0.00
+710,20240201,1,Financing,Debt principal repayments,-4875.56
+711,20240201,1,Financing,Dividends paid,0.00
+712,20240201,2,Operating,Customer receipts,199485.25
+713,20240201,2,Operating,Supplier payments,-115927.21
+714,20240201,2,Operating,Operating expense payments,-35487.80
+715,20240201,2,Operating,Interest paid,-541.19
+716,20240201,2,Operating,Tax paid,-6428.78
+717,20240201,2,Investing,Capital expenditure,-6736.76
+718,20240201,2,Financing,Debt proceeds,0.00
+719,20240201,2,Financing,Debt principal repayments,-1918.27
+720,20240201,2,Financing,Dividends paid,0.00
+721,20240201,3,Operating,Customer receipts,286709.96
+722,20240201,3,Operating,Supplier payments,-178629.75
+723,20240201,3,Operating,Operating expense payments,-52644.72
+724,20240201,3,Operating,Interest paid,-810.26
+725,20240201,3,Operating,Tax paid,-10411.37
+726,20240201,3,Investing,Capital expenditure,-10095.24
+727,20240201,3,Financing,Debt proceeds,0.00
+728,20240201,3,Financing,Debt principal repayments,-2391.44
+729,20240201,3,Financing,Dividends paid,0.00
+730,20240201,4,Operating,Customer receipts,341993.99
+731,20240201,4,Operating,Supplier payments,-203013.07
+732,20240201,4,Operating,Operating expense payments,-60784.87
+733,20240201,4,Operating,Interest paid,-1012.06
+734,20240201,4,Operating,Tax paid,-12880.99
+735,20240201,4,Investing,Capital expenditure,-11837.77
+736,20240201,4,Financing,Debt proceeds,0.00
+737,20240201,4,Financing,Debt principal repayments,-2746.31
+738,20240201,4,Financing,Dividends paid,0.00
+739,20240201,5,Operating,Customer receipts,459129.85
+740,20240201,5,Operating,Supplier payments,-284604.05
+741,20240201,5,Operating,Operating expense payments,-85665.46
+742,20240201,5,Operating,Interest paid,-1281.13
+743,20240201,5,Operating,Tax paid,-17268.57
+744,20240201,5,Investing,Capital expenditure,-16316.91
+745,20240201,5,Financing,Debt proceeds,0.00
+746,20240201,5,Financing,Debt principal repayments,-3219.48
+747,20240201,5,Financing,Dividends paid,0.00
+748,20240201,6,Operating,Customer receipts,234356.16
+749,20240201,6,Operating,Supplier payments,-148809.00
+750,20240201,6,Operating,Operating expense payments,-44344.12
+751,20240201,6,Operating,Interest paid,-473.92
+752,20240201,6,Operating,Tax paid,-9075.63
+753,20240201,6,Investing,Capital expenditure,-8407.25
+754,20240201,6,Financing,Debt proceeds,0.00
+755,20240201,6,Financing,Debt principal repayments,-1799.98
+756,20240201,6,Financing,Dividends paid,0.00
+757,20240301,1,Operating,Customer receipts,658737.51
+758,20240301,1,Operating,Supplier payments,-434242.22
+759,20240301,1,Operating,Operating expense payments,-123187.06
+760,20240301,1,Operating,Interest paid,-2193.61
+761,20240301,1,Operating,Tax paid,-22971.36
+762,20240301,1,Investing,Capital expenditure,-11935.82
+763,20240301,1,Financing,Debt proceeds,0.00
+764,20240301,1,Financing,Debt principal repayments,-5545.88
+765,20240301,1,Financing,Dividends paid,0.00
+766,20240301,2,Operating,Customer receipts,220347.79
+767,20240301,2,Operating,Supplier payments,-141623.69
+768,20240301,2,Operating,Operating expense payments,-40497.83
+769,20240301,2,Operating,Interest paid,-529.68
+770,20240301,2,Operating,Tax paid,-8559.52
+771,20240301,2,Investing,Capital expenditure,-4041.22
+772,20240301,2,Financing,Debt proceeds,0.00
+773,20240301,2,Financing,Debt principal repayments,-2095.71
+774,20240301,2,Financing,Dividends paid,0.00
+775,20240301,3,Operating,Customer receipts,315403.97
+776,20240301,3,Operating,Supplier payments,-208669.35
+777,20240301,3,Operating,Operating expense payments,-58002.38
+778,20240301,3,Operating,Interest paid,-795.91
+779,20240301,3,Operating,Tax paid,-11472.28
+780,20240301,3,Investing,Capital expenditure,-5749.81
+781,20240301,3,Financing,Debt proceeds,0.00
+782,20240301,3,Financing,Debt principal repayments,-2647.74
+783,20240301,3,Financing,Dividends paid,0.00
+784,20240301,4,Operating,Customer receipts,355583.30
+785,20240301,4,Operating,Supplier payments,-226357.06
+786,20240301,4,Operating,Operating expense payments,-65877.51
+787,20240301,4,Operating,Interest paid,-995.58
+788,20240301,4,Operating,Tax paid,-13516.22
+789,20240301,4,Investing,Capital expenditure,-6447.20
+790,20240301,4,Financing,Debt proceeds,57407.98
+791,20240301,4,Financing,Debt principal repayments,-3061.76
+792,20240301,4,Financing,Dividends paid,0.00
+793,20240301,5,Operating,Customer receipts,443328.55
+794,20240301,5,Operating,Supplier payments,-285940.85
+795,20240301,5,Operating,Operating expense payments,-80578.37
+796,20240301,5,Operating,Interest paid,-1261.81
+797,20240301,5,Operating,Tax paid,-15142.11
+798,20240301,5,Investing,Capital expenditure,-7889.55
+799,20240301,5,Financing,Debt proceeds,67758.48
+800,20240301,5,Financing,Debt principal repayments,-3613.79
+801,20240301,5,Financing,Dividends paid,0.00
+802,20240301,6,Operating,Customer receipts,276692.54
+803,20240301,6,Operating,Supplier payments,-186584.55
+804,20240301,6,Operating,Operating expense payments,-51059.36
+805,20240301,6,Operating,Interest paid,-463.12
+806,20240301,6,Operating,Tax paid,-10900.82
+807,20240301,6,Investing,Capital expenditure,-5124.63
+808,20240301,6,Financing,Debt proceeds,0.00
+809,20240301,6,Financing,Debt principal repayments,-1957.71
+810,20240301,6,Financing,Dividends paid,0.00
+811,20240401,1,Operating,Customer receipts,675998.32
+812,20240401,1,Operating,Supplier payments,-441587.61
+813,20240401,1,Operating,Operating expense payments,-127321.72
+814,20240401,1,Operating,Interest paid,-2160.33
+815,20240401,1,Operating,Tax paid,-22807.19
+816,20240401,1,Investing,Capital expenditure,-12202.66
+817,20240401,1,Financing,Debt proceeds,0.00
+818,20240401,1,Financing,Debt principal repayments,-5700.57
+819,20240401,1,Financing,Dividends paid,0.00
+820,20240401,2,Operating,Customer receipts,259846.51
+821,20240401,2,Operating,Supplier payments,-172447.77
+822,20240401,2,Operating,Operating expense payments,-48411.96
+823,20240401,2,Operating,Interest paid,-517.10
+824,20240401,2,Operating,Tax paid,-10076.58
+825,20240401,2,Investing,Capital expenditure,-4772.27
+826,20240401,2,Financing,Debt proceeds,0.00
+827,20240401,2,Financing,Debt principal repayments,-2136.66
+828,20240401,2,Financing,Dividends paid,0.00
+829,20240401,3,Operating,Customer receipts,321641.66
+830,20240401,3,Operating,Supplier payments,-209279.22
+831,20240401,3,Operating,Operating expense payments,-57590.79
+832,20240401,3,Operating,Interest paid,-780.02
+833,20240401,3,Operating,Tax paid,-11997.63
+834,20240401,3,Investing,Capital expenditure,-5795.49
+835,20240401,3,Financing,Debt proceeds,0.00
+836,20240401,3,Financing,Debt principal repayments,-2706.88
+837,20240401,3,Financing,Dividends paid,0.00
+838,20240401,4,Operating,Customer receipts,392125.24
+839,20240401,4,Operating,Supplier payments,-255096.93
+840,20240401,4,Operating,Operating expense payments,-76369.77
+841,20240401,4,Operating,Interest paid,-1321.66
+842,20240401,4,Operating,Tax paid,-14245.34
+843,20240401,4,Investing,Capital expenditure,-7149.56
+844,20240401,4,Financing,Debt proceeds,0.00
+845,20240401,4,Financing,Debt principal repayments,-3134.55
+846,20240401,4,Financing,Dividends paid,0.00
+847,20240401,5,Operating,Customer receipts,432312.76
+848,20240401,5,Operating,Supplier payments,-275543.19
+849,20240401,5,Operating,Operating expense payments,-77886.61
+850,20240401,5,Operating,Interest paid,-1646.68
+851,20240401,5,Operating,Tax paid,-15714.58
+852,20240401,5,Investing,Capital expenditure,-7757.94
+853,20240401,5,Financing,Debt proceeds,0.00
+854,20240401,5,Financing,Debt principal repayments,-3704.78
+855,20240401,5,Financing,Dividends paid,0.00
+856,20240401,6,Operating,Customer receipts,217178.21
+857,20240401,6,Operating,Supplier payments,-127939.16
+858,20240401,6,Operating,Operating expense payments,-34919.07
+859,20240401,6,Operating,Interest paid,-451.38
+860,20240401,6,Operating,Tax paid,-8271.04
+861,20240401,6,Investing,Capital expenditure,-3642.41
+862,20240401,6,Financing,Debt proceeds,0.00
+863,20240401,6,Financing,Debt principal repayments,-1994.10
+864,20240401,6,Financing,Dividends paid,0.00
+865,20240501,1,Operating,Customer receipts,710277.47
+866,20240501,1,Operating,Supplier payments,-462687.21
+867,20240501,1,Operating,Operating expense payments,-134115.00
+868,20240501,1,Operating,Interest paid,-2126.13
+869,20240501,1,Operating,Tax paid,-24921.87
+870,20240501,1,Investing,Capital expenditure,-12872.01
+871,20240501,1,Financing,Debt proceeds,0.00
+872,20240501,1,Financing,Debt principal repayments,-5958.38
+873,20240501,1,Financing,Dividends paid,-12515.11
+874,20240501,2,Operating,Customer receipts,266205.08
+875,20240501,2,Operating,Supplier payments,-176155.06
+876,20240501,2,Operating,Operating expense payments,-46641.02
+877,20240501,2,Operating,Interest paid,-504.28
+878,20240501,2,Operating,Tax paid,-9801.52
+879,20240501,2,Investing,Capital expenditure,-4794.59
+880,20240501,2,Financing,Debt proceeds,0.00
+881,20240501,2,Financing,Debt principal repayments,-2204.90
+882,20240501,2,Financing,Dividends paid,-4922.07
+883,20240501,3,Operating,Customer receipts,339041.31
+884,20240501,3,Operating,Supplier payments,-221197.70
+885,20240501,3,Operating,Operating expense payments,-63162.90
+886,20240501,3,Operating,Interest paid,-763.78
+887,20240501,3,Operating,Tax paid,-12244.16
+888,20240501,3,Investing,Capital expenditure,-6148.66
+889,20240501,3,Financing,Debt proceeds,0.00
+890,20240501,3,Financing,Debt principal repayments,-2805.46
+891,20240501,3,Financing,Dividends paid,-6148.70
+892,20240501,4,Operating,Customer receipts,415230.45
+893,20240501,4,Operating,Supplier payments,-273711.85
+894,20240501,4,Operating,Operating expense payments,-76581.18
+895,20240501,4,Operating,Interest paid,-1302.85
+896,20240501,4,Operating,Tax paid,-14844.81
+897,20240501,4,Investing,Capital expenditure,-7522.65
+898,20240501,4,Financing,Debt proceeds,0.00
+899,20240501,4,Financing,Debt principal repayments,-3255.88
+900,20240501,4,Financing,Dividends paid,-7454.68
+901,20240501,5,Operating,Customer receipts,523953.15
+902,20240501,5,Operating,Supplier payments,-352215.69
+903,20240501,5,Operating,Operating expense payments,-97763.92
+904,20240501,5,Operating,Interest paid,-1624.45
+905,20240501,5,Operating,Tax paid,-20703.38
+906,20240501,5,Investing,Capital expenditure,-9798.45
+907,20240501,5,Financing,Debt proceeds,0.00
+908,20240501,5,Financing,Debt principal repayments,-3856.43
+909,20240501,5,Financing,Dividends paid,-10396.70
+910,20240501,6,Operating,Customer receipts,217895.16
+911,20240501,6,Operating,Supplier payments,-136809.87
+912,20240501,6,Operating,Operating expense payments,-39040.21
+913,20240501,6,Operating,Interest paid,-439.41
+914,20240501,6,Operating,Tax paid,-8834.16
+915,20240501,6,Investing,Capital expenditure,-3983.51
+916,20240501,6,Financing,Debt proceeds,0.00
+917,20240501,6,Financing,Debt principal repayments,-2054.77
+918,20240501,6,Financing,Dividends paid,-4436.28
+919,20240601,1,Operating,Customer receipts,776447.97
+920,20240601,1,Operating,Supplier payments,-518788.70
+921,20240601,1,Operating,Operating expense payments,-145666.17
+922,20240601,1,Operating,Interest paid,-2090.38
+923,20240601,1,Operating,Tax paid,-26176.70
+924,20240601,1,Investing,Capital expenditure,-14141.04
+925,20240601,1,Financing,Debt proceeds,0.00
+926,20240601,1,Financing,Debt principal repayments,-6113.07
+927,20240601,1,Financing,Dividends paid,0.00
+928,20240601,2,Operating,Customer receipts,298491.73
+929,20240601,2,Operating,Supplier payments,-198589.12
+930,20240601,2,Operating,Operating expense payments,-56343.30
+931,20240601,2,Operating,Interest paid,-491.06
+932,20240601,2,Operating,Tax paid,-10712.77
+933,20240601,2,Investing,Capital expenditure,-5459.26
+934,20240601,2,Financing,Debt proceeds,0.00
+935,20240601,2,Financing,Debt principal repayments,-2245.85
+936,20240601,2,Financing,Dividends paid,0.00
+937,20240601,3,Operating,Customer receipts,340309.39
+938,20240601,3,Operating,Supplier payments,-220648.99
+939,20240601,3,Operating,Operating expense payments,-62922.25
+940,20240601,3,Operating,Interest paid,-746.95
+941,20240601,3,Operating,Tax paid,-12151.18
+942,20240601,3,Investing,Capital expenditure,-6122.12
+943,20240601,3,Financing,Debt proceeds,0.00
+944,20240601,3,Financing,Debt principal repayments,-2864.61
+945,20240601,3,Financing,Dividends paid,0.00
+946,20240601,4,Operating,Customer receipts,463646.06
+947,20240601,4,Operating,Supplier payments,-306264.54
+948,20240601,4,Operating,Operating expense payments,-88451.73
+949,20240601,4,Operating,Interest paid,-1283.31
+950,20240601,4,Operating,Tax paid,-16755.32
+951,20240601,4,Investing,Capital expenditure,-8468.60
+952,20240601,4,Financing,Debt proceeds,0.00
+953,20240601,4,Financing,Debt principal repayments,-3328.67
+954,20240601,4,Financing,Dividends paid,0.00
+955,20240601,5,Operating,Customer receipts,520139.12
+956,20240601,5,Operating,Supplier payments,-336489.08
+957,20240601,5,Operating,Operating expense payments,-93122.28
+958,20240601,5,Operating,Interest paid,-1601.31
+959,20240601,5,Operating,Tax paid,-19013.83
+960,20240601,5,Investing,Capital expenditure,-9266.81
+961,20240601,5,Financing,Debt proceeds,0.00
+962,20240601,5,Financing,Debt principal repayments,-3947.43
+963,20240601,5,Financing,Dividends paid,0.00
+964,20240601,6,Operating,Customer receipts,251517.96
+965,20240601,6,Operating,Supplier payments,-170764.93
+966,20240601,6,Operating,Operating expense payments,-47016.24
+967,20240601,6,Operating,Interest paid,-427.08
+968,20240601,6,Operating,Tax paid,-9167.68
+969,20240601,6,Investing,Capital expenditure,-4646.70
+970,20240601,6,Financing,Debt proceeds,0.00
+971,20240601,6,Financing,Debt principal repayments,-2091.16
+972,20240601,6,Financing,Dividends paid,0.00
+973,20240701,1,Operating,Customer receipts,798456.80
+974,20240701,1,Operating,Supplier payments,-518520.58
+975,20240701,1,Operating,Operating expense payments,-145896.87
+976,20240701,1,Operating,Interest paid,-2053.70
+977,20240701,1,Operating,Tax paid,-29533.33
+978,20240701,1,Investing,Capital expenditure,-14406.77
+979,20240701,1,Financing,Debt proceeds,0.00
+980,20240701,1,Financing,Debt principal repayments,-6216.20
+981,20240701,1,Financing,Dividends paid,0.00
+982,20240701,2,Operating,Customer receipts,288374.94
+983,20240701,2,Operating,Supplier payments,-185996.29
+984,20240701,2,Operating,Operating expense payments,-51680.81
+985,20240701,2,Operating,Interest paid,-477.58
+986,20240701,2,Operating,Tax paid,-10658.49
+987,20240701,2,Investing,Capital expenditure,-5150.63
+988,20240701,2,Financing,Debt proceeds,0.00
+989,20240701,2,Financing,Debt principal repayments,-2273.15
+990,20240701,2,Financing,Dividends paid,0.00
+991,20240701,3,Operating,Customer receipts,390439.28
+992,20240701,3,Operating,Supplier payments,-260095.16
+993,20240701,3,Operating,Operating expense payments,-71370.13
+994,20240701,3,Operating,Interest paid,-729.76
+995,20240701,3,Operating,Tax paid,-14663.10
+996,20240701,3,Investing,Capital expenditure,-7163.25
+997,20240701,3,Financing,Debt proceeds,0.00
+998,20240701,3,Financing,Debt principal repayments,-2904.04
+999,20240701,3,Financing,Dividends paid,0.00
+1000,20240701,4,Operating,Customer receipts,478660.31
+1001,20240701,4,Operating,Supplier payments,-311201.60
+1002,20240701,4,Operating,Operating expense payments,-88684.21
+1003,20240701,4,Operating,Interest paid,-1263.34
+1004,20240701,4,Operating,Tax paid,-17664.36
+1005,20240701,4,Investing,Capital expenditure,-8637.89
+1006,20240701,4,Financing,Debt proceeds,0.00
+1007,20240701,4,Financing,Debt principal repayments,-3377.20
+1008,20240701,4,Financing,Dividends paid,0.00
+1009,20240701,5,Operating,Customer receipts,553587.25
+1010,20240701,5,Operating,Supplier payments,-366021.41
+1011,20240701,5,Operating,Operating expense payments,-100736.17
+1012,20240701,5,Operating,Interest paid,-1577.62
+1013,20240701,5,Operating,Tax paid,-20245.53
+1014,20240701,5,Investing,Capital expenditure,-10117.74
+1015,20240701,5,Financing,Debt proceeds,0.00
+1016,20240701,5,Financing,Debt principal repayments,-4008.09
+1017,20240701,5,Financing,Dividends paid,0.00
+1018,20240701,6,Operating,Customer receipts,261522.74
+1019,20240701,6,Operating,Supplier payments,-174163.40
+1020,20240701,6,Operating,Operating expense payments,-48553.76
+1021,20240701,6,Operating,Interest paid,-414.54
+1022,20240701,6,Operating,Tax paid,-8967.28
+1023,20240701,6,Investing,Capital expenditure,-4720.74
+1024,20240701,6,Financing,Debt proceeds,0.00
+1025,20240701,6,Financing,Debt principal repayments,-2115.43
+1026,20240701,6,Financing,Dividends paid,0.00
+1027,20240801,1,Operating,Customer receipts,746007.86
+1028,20240801,1,Operating,Supplier payments,-553446.78
+1029,20240801,1,Operating,Operating expense payments,-134315.59
+1030,20240801,1,Operating,Interest paid,-2016.41
+1031,20240801,1,Operating,Tax paid,-27442.97
+1032,20240801,1,Investing,Capital expenditure,-25825.94
+1033,20240801,1,Financing,Debt proceeds,0.00
+1034,20240801,1,Financing,Debt principal repayments,-6113.07
+1035,20240801,1,Financing,Dividends paid,0.00
+1036,20240801,2,Operating,Customer receipts,268433.85
+1037,20240801,2,Operating,Supplier payments,-201853.23
+1038,20240801,2,Operating,Operating expense payments,-48006.60
+1039,20240801,2,Operating,Interest paid,-463.94
+1040,20240801,2,Operating,Tax paid,-9525.60
+1041,20240801,2,Investing,Capital expenditure,-9302.55
+1042,20240801,2,Financing,Debt proceeds,0.00
+1043,20240801,2,Financing,Debt principal repayments,-2245.85
+1044,20240801,2,Financing,Dividends paid,0.00
+1045,20240801,3,Operating,Customer receipts,337678.74
+1046,20240801,3,Operating,Supplier payments,-248762.35
+1047,20240801,3,Operating,Operating expense payments,-59373.02
+1048,20240801,3,Operating,Interest paid,-712.34
+1049,20240801,3,Operating,Tax paid,-12359.61
+1050,20240801,3,Investing,Capital expenditure,-11503.50
+1051,20240801,3,Financing,Debt proceeds,0.00
+1052,20240801,3,Financing,Debt principal repayments,-2864.61
+1053,20240801,3,Financing,Dividends paid,0.00
+1054,20240801,4,Operating,Customer receipts,416580.38
+1055,20240801,4,Operating,Supplier payments,-307660.90
+1056,20240801,4,Operating,Operating expense payments,-74153.85
+1057,20240801,4,Operating,Interest paid,-1243.08
+1058,20240801,4,Operating,Tax paid,-14630.47
+1059,20240801,4,Investing,Capital expenditure,-14249.25
+1060,20240801,4,Financing,Debt proceeds,0.00
+1061,20240801,4,Financing,Debt principal repayments,-3328.67
+1062,20240801,4,Financing,Dividends paid,0.00
+1063,20240801,5,Operating,Customer receipts,497747.00
+1064,20240801,5,Operating,Supplier payments,-374720.53
+1065,20240801,5,Operating,Operating expense payments,-89311.77
+1066,20240801,5,Operating,Interest paid,-1553.58
+1067,20240801,5,Operating,Tax paid,-15755.61
+1068,20240801,5,Investing,Capital expenditure,-16926.75
+1069,20240801,5,Financing,Debt proceeds,0.00
+1070,20240801,5,Financing,Debt principal repayments,-3947.43
+1071,20240801,5,Financing,Dividends paid,0.00
+1072,20240801,6,Operating,Customer receipts,265040.90
+1073,20240801,6,Operating,Supplier payments,-203034.55
+1074,20240801,6,Operating,Operating expense payments,-47259.41
+1075,20240801,6,Operating,Interest paid,-401.84
+1076,20240801,6,Operating,Tax paid,-9910.21
+1077,20240801,6,Investing,Capital expenditure,-9297.77
+1078,20240801,6,Financing,Debt proceeds,0.00
+1079,20240801,6,Financing,Debt principal repayments,-2091.16
+1080,20240801,6,Financing,Dividends paid,0.00
+1081,20240901,1,Operating,Customer receipts,727383.00
+1082,20240901,1,Operating,Supplier payments,-486843.48
+1083,20240901,1,Operating,Operating expense payments,-130423.38
+1084,20240901,1,Operating,Interest paid,-1979.73
+1085,20240901,1,Operating,Tax paid,-26779.24
+1086,20240901,1,Investing,Capital expenditure,-13064.65
+1087,20240901,1,Financing,Debt proceeds,0.00
+1088,20240901,1,Financing,Debt principal repayments,-5803.69
+1089,20240901,1,Financing,Dividends paid,0.00
+1090,20240901,2,Operating,Customer receipts,255994.01
+1091,20240901,2,Operating,Supplier payments,-168845.47
+1092,20240901,2,Operating,Operating expense payments,-46575.02
+1093,20240901,2,Operating,Interest paid,-450.47
+1094,20240901,2,Operating,Tax paid,-9532.73
+1095,20240901,2,Investing,Capital expenditure,-4581.55
+1096,20240901,2,Financing,Debt proceeds,0.00
+1097,20240901,2,Financing,Debt principal repayments,-2163.96
+1098,20240901,2,Financing,Dividends paid,0.00
+1099,20240901,3,Operating,Customer receipts,350455.61
+1100,20240901,3,Operating,Supplier payments,-240915.61
+1101,20240901,3,Operating,Operating expense payments,-64366.65
+1102,20240901,3,Operating,Interest paid,-695.15
+1103,20240901,3,Operating,Tax paid,-12653.95
+1104,20240901,3,Investing,Capital expenditure,-6366.79
+1105,20240901,3,Financing,Debt proceeds,0.00
+1106,20240901,3,Financing,Debt principal repayments,-2746.31
+1107,20240901,3,Financing,Dividends paid,0.00
+1108,20240901,4,Operating,Customer receipts,354661.68
+1109,20240901,4,Operating,Supplier payments,-220369.41
+1110,20240901,4,Operating,Operating expense payments,-63003.30
+1111,20240901,4,Operating,Interest paid,-1223.11
+1112,20240901,4,Operating,Tax paid,-13164.83
+1113,20240901,4,Investing,Capital expenditure,-6242.81
+1114,20240901,4,Financing,Debt proceeds,0.00
+1115,20240901,4,Financing,Debt principal repayments,-3183.08
+1116,20240901,4,Financing,Dividends paid,0.00
+1117,20240901,5,Operating,Customer receipts,486812.76
+1118,20240901,5,Operating,Supplier payments,-323851.03
+1119,20240901,5,Operating,Operating expense payments,-91825.70
+1120,20240901,5,Operating,Interest paid,-1529.89
+1121,20240901,5,Operating,Tax paid,-17356.90
+1122,20240901,5,Investing,Capital expenditure,-8775.24
+1123,20240901,5,Financing,Debt proceeds,0.00
+1124,20240901,5,Financing,Debt principal repayments,-3765.44
+1125,20240901,5,Financing,Dividends paid,0.00
+1126,20240901,6,Operating,Customer receipts,231525.79
+1127,20240901,6,Operating,Supplier payments,-142776.56
+1128,20240901,6,Operating,Operating expense payments,-40438.81
+1129,20240901,6,Operating,Interest paid,-389.30
+1130,20240901,6,Operating,Tax paid,-9097.05
+1131,20240901,6,Investing,Capital expenditure,-4032.63
+1132,20240901,6,Financing,Debt proceeds,0.00
+1133,20240901,6,Financing,Debt principal repayments,-2018.37
+1134,20240901,6,Financing,Dividends paid,0.00
+1135,20241001,1,Operating,Customer receipts,850401.44
+1136,20241001,1,Operating,Supplier payments,-491714.21
+1137,20241001,1,Operating,Operating expense payments,-159130.07
+1138,20241001,1,Operating,Interest paid,-1944.90
+1139,20241001,1,Operating,Tax paid,-29473.95
+1140,20241001,1,Investing,Capital expenditure,-15642.32
+1141,20241001,1,Financing,Debt proceeds,0.00
+1142,20241001,1,Financing,Debt principal repayments,-6422.45
+1143,20241001,1,Financing,Dividends paid,0.00
+1144,20241001,2,Operating,Customer receipts,296229.55
+1145,20241001,2,Operating,Supplier payments,-163848.62
+1146,20241001,2,Operating,Operating expense payments,-53324.11
+1147,20241001,2,Operating,Interest paid,-437.48
+1148,20241001,2,Operating,Tax paid,-12225.83
+1149,20241001,2,Investing,Capital expenditure,-5444.29
+1150,20241001,2,Financing,Debt proceeds,0.00
+1151,20241001,2,Financing,Debt principal repayments,-2327.75
+1152,20241001,2,Financing,Dividends paid,0.00
+1153,20241001,3,Operating,Customer receipts,397769.57
+1154,20241001,3,Operating,Supplier payments,-223596.33
+1155,20241001,3,Operating,Operating expense payments,-73224.64
+1156,20241001,3,Operating,Interest paid,-678.67
+1157,20241001,3,Operating,Tax paid,-15241.81
+1158,20241001,3,Investing,Capital expenditure,-7278.36
+1159,20241001,3,Financing,Debt proceeds,0.00
+1160,20241001,3,Financing,Debt principal repayments,-2982.90
+1161,20241001,3,Financing,Dividends paid,0.00
+1162,20241001,4,Operating,Customer receipts,426645.16
+1163,20241001,4,Operating,Supplier payments,-243041.34
+1164,20241001,4,Operating,Operating expense payments,-81771.02
+1165,20241001,4,Operating,Interest paid,-1204.01
+1166,20241001,4,Operating,Tax paid,-15185.18
+1167,20241001,4,Investing,Capital expenditure,-7894.31
+1168,20241001,4,Financing,Debt proceeds,0.00
+1169,20241001,4,Financing,Debt principal repayments,-3474.26
+1170,20241001,4,Financing,Dividends paid,0.00
+1171,20241001,5,Operating,Customer receipts,524367.36
+1172,20241001,5,Operating,Supplier payments,-291799.93
+1173,20241001,5,Operating,Operating expense payments,-100413.04
+1174,20241001,5,Operating,Interest paid,-1507.30
+1175,20241001,5,Operating,Tax paid,-17973.24
+1176,20241001,5,Investing,Capital expenditure,-9584.23
+1177,20241001,5,Financing,Debt proceeds,0.00
+1178,20241001,5,Financing,Debt principal repayments,-4129.41
+1179,20241001,5,Financing,Dividends paid,0.00
+1180,20241001,6,Operating,Customer receipts,264485.83
+1181,20241001,6,Operating,Supplier payments,-148932.37
+1182,20241001,6,Operating,Operating expense payments,-48514.74
+1183,20241001,6,Operating,Interest paid,-377.19
+1184,20241001,6,Operating,Tax paid,-10447.86
+1185,20241001,6,Investing,Capital expenditure,-4920.58
+1186,20241001,6,Financing,Debt proceeds,0.00
+1187,20241001,6,Financing,Debt principal repayments,-2163.96
+1188,20241001,6,Financing,Dividends paid,0.00
+1189,20241101,1,Operating,Customer receipts,968908.83
+1190,20241101,1,Operating,Supplier payments,-684171.54
+1191,20241101,1,Operating,Operating expense payments,-173334.60
+1192,20241101,1,Operating,Interest paid,-1906.37
+1193,20241101,1,Operating,Tax paid,-24125.77
+1194,20241101,1,Investing,Capital expenditure,-17709.03
+1195,20241101,1,Financing,Debt proceeds,0.00
+1196,20241101,1,Financing,Debt principal repayments,-8074.72
+1197,20241101,1,Financing,Dividends paid,-12115.33
+1198,20241101,2,Operating,Customer receipts,337019.64
+1199,20241101,2,Operating,Supplier payments,-239149.77
+1200,20241101,2,Operating,Operating expense payments,-62827.12
+1201,20241101,2,Operating,Interest paid,-423.52
+1202,20241101,2,Operating,Tax paid,-7661.64
+1203,20241101,2,Investing,Capital expenditure,-6159.31
+1204,20241101,2,Financing,Debt proceeds,0.00
+1205,20241101,2,Financing,Debt principal repayments,-2710.39
+1206,20241101,2,Financing,Dividends paid,-3847.48
+1207,20241101,3,Operating,Customer receipts,443375.93
+1208,20241101,3,Operating,Supplier payments,-311940.15
+1209,20241101,3,Operating,Operating expense payments,-81801.57
+1210,20241101,3,Operating,Interest paid,-660.77
+1211,20241101,3,Operating,Tax paid,-10171.49
+1212,20241101,3,Investing,Capital expenditure,-8085.72
+1213,20241101,3,Financing,Debt proceeds,0.00
+1214,20241101,3,Financing,Debt principal repayments,-3568.68
+1215,20241101,3,Financing,Dividends paid,-5107.86
+1216,20241101,4,Operating,Customer receipts,503725.75
+1217,20241101,4,Operating,Supplier payments,-356051.00
+1218,20241101,4,Operating,Operating expense payments,-91909.76
+1219,20241101,4,Operating,Interest paid,-1183.16
+1220,20241101,4,Operating,Tax paid,-13111.59
+1221,20241101,4,Investing,Capital expenditure,-9242.30
+1222,20241101,4,Financing,Debt proceeds,0.00
+1223,20241101,4,Financing,Debt principal repayments,-4212.40
+1224,20241101,4,Financing,Dividends paid,-6584.30
+1225,20241101,5,Operating,Customer receipts,560536.08
+1226,20241101,5,Operating,Supplier payments,-392648.70
+1227,20241101,5,Operating,Operating expense payments,-105612.59
+1228,20241101,5,Operating,Interest paid,-1482.52
+1229,20241101,5,Operating,Tax paid,-11514.00
+1230,20241101,5,Investing,Capital expenditure,-10200.59
+1231,20241101,5,Financing,Debt proceeds,0.00
+1232,20241101,5,Financing,Debt principal repayments,-5070.70
+1233,20241101,5,Financing,Dividends paid,-5782.03
+1234,20241101,6,Operating,Customer receipts,300208.47
+1235,20241101,6,Operating,Supplier payments,-216349.71
+1236,20241101,6,Operating,Operating expense payments,-55873.43
+1237,20241101,6,Operating,Interest paid,-364.20
+1238,20241101,6,Operating,Tax paid,-6573.22
+1239,20241101,6,Investing,Capital expenditure,-5509.82
+1240,20241101,6,Financing,Debt proceeds,0.00
+1241,20241101,6,Financing,Debt principal repayments,-2495.82
+1242,20241101,6,Financing,Dividends paid,-3300.90
+1243,20241201,1,Operating,Customer receipts,1124162.36
+1244,20241201,1,Operating,Supplier payments,-832246.96
+1245,20241201,1,Operating,Operating expense payments,-206306.29
+1246,20241201,1,Operating,Interest paid,-1857.92
+1247,20241201,1,Operating,Tax paid,-25637.41
+1248,20241201,1,Investing,Capital expenditure,-20612.35
+1249,20241201,1,Financing,Debt proceeds,0.00
+1250,20241201,1,Financing,Debt principal repayments,-8874.88
+1251,20241201,1,Financing,Dividends paid,0.00
+1252,20241201,2,Operating,Customer receipts,334393.11
+1253,20241201,2,Operating,Supplier payments,-235766.83
+1254,20241201,2,Operating,Operating expense payments,-62182.35
+1255,20241201,2,Operating,Interest paid,-407.25
+1256,20241201,2,Operating,Tax paid,-8146.11
+1257,20241201,2,Investing,Capital expenditure,-5998.12
+1258,20241201,2,Financing,Debt proceeds,0.00
+1259,20241201,2,Financing,Debt principal repayments,-2922.20
+1260,20241201,2,Financing,Dividends paid,0.00
+1261,20241201,3,Operating,Customer receipts,460698.32
+1262,20241201,3,Operating,Supplier payments,-331473.61
+1263,20241201,3,Operating,Operating expense payments,-82848.46
+1264,20241201,3,Operating,Interest paid,-639.36
+1265,20241201,3,Operating,Tax paid,-11168.13
+1266,20241201,3,Investing,Capital expenditure,-8323.48
+1267,20241201,3,Financing,Debt proceeds,0.00
+1268,20241201,3,Financing,Debt principal repayments,-3874.62
+1269,20241201,3,Financing,Dividends paid,0.00
+1270,20241201,4,Operating,Customer receipts,614244.82
+1271,20241201,4,Operating,Supplier payments,-461955.47
+1272,20241201,4,Operating,Operating expense payments,-111277.10
+1273,20241201,4,Operating,Interest paid,-1157.89
+1274,20241201,4,Operating,Tax paid,-14039.71
+1275,20241201,4,Investing,Capital expenditure,-11327.48
+1276,20241201,4,Financing,Debt proceeds,0.00
+1277,20241201,4,Financing,Debt principal repayments,-4588.95
+1278,20241201,4,Financing,Dividends paid,0.00
+1279,20241201,5,Operating,Customer receipts,663769.18
+1280,20241201,5,Operating,Supplier payments,-496353.55
+1281,20241201,5,Operating,Operating expense payments,-126850.71
+1282,20241201,5,Operating,Interest paid,-1452.10
+1283,20241201,5,Operating,Tax paid,-14596.07
+1284,20241201,5,Investing,Capital expenditure,-12331.39
+1285,20241201,5,Financing,Debt proceeds,0.00
+1286,20241201,5,Financing,Debt principal repayments,-5541.37
+1287,20241201,5,Financing,Dividends paid,0.00
+1288,20241201,6,Operating,Customer receipts,296855.05
+1289,20241201,6,Operating,Supplier payments,-214644.95
+1290,20241201,6,Operating,Operating expense payments,-52492.45
+1291,20241201,6,Operating,Interest paid,-349.23
+1292,20241201,6,Operating,Tax paid,-6371.64
+1293,20241201,6,Investing,Capital expenditure,-5306.86
+1294,20241201,6,Financing,Debt proceeds,0.00
+1295,20241201,6,Financing,Debt principal repayments,-2684.09
+1296,20241201,6,Financing,Dividends paid,0.00
+1297,20250101,1,Operating,Customer receipts,671389.01
+1298,20250101,1,Operating,Supplier payments,-391183.68
+1299,20250101,1,Operating,Operating expense payments,-114503.94
+1300,20250101,1,Operating,Interest paid,-1804.67
+1301,20250101,1,Operating,Tax paid,-16162.86
+1302,20250101,1,Investing,Capital expenditure,-10810.80
+1303,20250101,1,Financing,Debt proceeds,0.00
+1304,20250101,1,Financing,Debt principal repayments,-5267.00
+1305,20250101,1,Financing,Dividends paid,0.00
+1306,20250101,2,Operating,Customer receipts,258468.39
+1307,20250101,2,Operating,Supplier payments,-163008.59
+1308,20250101,2,Operating,Operating expense payments,-47245.60
+1309,20250101,2,Operating,Interest paid,-389.72
+1310,20250101,2,Operating,Tax paid,-6679.53
+1311,20250101,2,Investing,Capital expenditure,-4451.35
+1312,20250101,2,Financing,Debt proceeds,0.00
+1313,20250101,2,Financing,Debt principal repayments,-2053.27
+1314,20250101,2,Financing,Dividends paid,0.00
+1315,20250101,3,Operating,Customer receipts,314340.98
+1316,20250101,3,Operating,Supplier payments,-187563.81
+1317,20250101,3,Operating,Operating expense payments,-53532.62
+1318,20250101,3,Operating,Interest paid,-616.11
+1319,20250101,3,Operating,Tax paid,-9105.15
+1320,20250101,3,Investing,Capital expenditure,-5259.87
+1321,20250101,3,Financing,Debt proceeds,0.00
+1322,20250101,3,Financing,Debt principal repayments,-2567.47
+1323,20250101,3,Financing,Dividends paid,0.00
+1324,20250101,4,Operating,Customer receipts,384081.69
+1325,20250101,4,Operating,Supplier payments,-236330.84
+1326,20250101,4,Operating,Operating expense payments,-67682.49
+1327,20250101,4,Operating,Interest paid,-1130.35
+1328,20250101,4,Operating,Tax paid,-7660.00
+1329,20250101,4,Investing,Capital expenditure,-6253.91
+1330,20250101,4,Financing,Debt proceeds,0.00
+1331,20250101,4,Financing,Debt principal repayments,-2953.12
+1332,20250101,4,Financing,Dividends paid,0.00
+1333,20250101,5,Operating,Customer receipts,477839.77
+1334,20250101,5,Operating,Supplier payments,-282783.65
+1335,20250101,5,Operating,Operating expense payments,-77901.18
+1336,20250101,5,Operating,Interest paid,-1418.85
+1337,20250101,5,Operating,Tax paid,-13774.50
+1338,20250101,5,Investing,Capital expenditure,-7782.28
+1339,20250101,5,Financing,Debt proceeds,0.00
+1340,20250101,5,Financing,Debt principal repayments,-3467.31
+1341,20250101,5,Financing,Dividends paid,0.00
+1342,20250101,6,Operating,Customer receipts,242987.98
+1343,20250101,6,Operating,Supplier payments,-150138.66
+1344,20250101,6,Operating,Operating expense payments,-41247.99
+1345,20250101,6,Operating,Interest paid,-333.12
+1346,20250101,6,Operating,Tax paid,-7649.79
+1347,20250101,6,Investing,Capital expenditure,-4168.96
+1348,20250101,6,Financing,Debt proceeds,0.00
+1349,20250101,6,Financing,Debt principal repayments,-1924.73
+1350,20250101,6,Financing,Dividends paid,0.00
+1351,20250201,1,Operating,Customer receipts,680091.15
+1352,20250201,1,Operating,Supplier payments,-426521.78
+1353,20250201,1,Operating,Operating expense payments,-126589.23
+1354,20250201,1,Operating,Interest paid,-1773.07
+1355,20250201,1,Operating,Tax paid,-21731.54
+1356,20250201,1,Investing,Capital expenditure,-24218.92
+1357,20250201,1,Financing,Debt proceeds,0.00
+1358,20250201,1,Financing,Debt principal repayments,-5503.25
+1359,20250201,1,Financing,Dividends paid,0.00
+1360,20250201,2,Operating,Customer receipts,260786.34
+1361,20250201,2,Operating,Supplier payments,-172028.37
+1362,20250201,2,Operating,Operating expense payments,-48826.91
+1363,20250201,2,Operating,Interest paid,-377.40
+1364,20250201,2,Operating,Tax paid,-7682.68
+1365,20250201,2,Investing,Capital expenditure,-9198.07
+1366,20250201,2,Financing,Debt proceeds,0.00
+1367,20250201,2,Financing,Debt principal repayments,-2115.81
+1368,20250201,2,Financing,Dividends paid,0.00
+1369,20250201,3,Operating,Customer receipts,295659.10
+1370,20250201,3,Operating,Supplier payments,-185811.64
+1371,20250201,3,Operating,Operating expense payments,-55502.84
+1372,20250201,3,Operating,Interest paid,-600.71
+1373,20250201,3,Operating,Tax paid,-8931.99
+1374,20250201,3,Investing,Capital expenditure,-10366.08
+1375,20250201,3,Financing,Debt proceeds,0.00
+1376,20250201,3,Financing,Debt principal repayments,-2657.80
+1377,20250201,3,Financing,Dividends paid,0.00
+1378,20250201,4,Operating,Customer receipts,413383.91
+1379,20250201,4,Operating,Supplier payments,-279904.06
+1380,20250201,4,Operating,Operating expense payments,-82068.01
+1381,20250201,4,Operating,Interest paid,-1112.64
+1382,20250201,4,Operating,Tax paid,-9184.85
+1383,20250201,4,Investing,Capital expenditure,-14813.32
+1384,20250201,4,Financing,Debt proceeds,0.00
+1385,20250201,4,Financing,Debt principal repayments,-3064.29
+1386,20250201,4,Financing,Dividends paid,0.00
+1387,20250201,5,Operating,Customer receipts,393885.72
+1388,20250201,5,Operating,Supplier payments,-238778.50
+1389,20250201,5,Operating,Operating expense payments,-71696.43
+1390,20250201,5,Operating,Interest paid,-1398.05
+1391,20250201,5,Operating,Tax paid,-11136.92
+1392,20250201,5,Investing,Capital expenditure,-13490.49
+1393,20250201,5,Financing,Debt proceeds,0.00
+1394,20250201,5,Financing,Debt principal repayments,-3606.28
+1395,20250201,5,Financing,Dividends paid,0.00
+1396,20250201,6,Operating,Customer receipts,241205.35
+1397,20250201,6,Operating,Supplier payments,-159038.79
+1398,20250201,6,Operating,Operating expense payments,-46203.90
+1399,20250201,6,Operating,Interest paid,-321.57
+1400,20250201,6,Operating,Tax paid,-7011.81
+1401,20250201,6,Investing,Capital expenditure,-8515.92
+1402,20250201,6,Financing,Debt proceeds,0.00
+1403,20250201,6,Financing,Debt principal repayments,-1980.31
+1404,20250201,6,Financing,Dividends paid,0.00
+1405,20250301,1,Operating,Customer receipts,773776.96
+1406,20250301,1,Operating,Supplier payments,-530814.66
+1407,20250301,1,Operating,Operating expense payments,-140771.28
+1408,20250301,1,Operating,Interest paid,-1740.05
+1409,20250301,1,Operating,Tax paid,-25327.88
+1410,20250301,1,Investing,Capital expenditure,-14148.02
+1411,20250301,1,Financing,Debt proceeds,0.00
+1412,20250301,1,Financing,Debt principal repayments,-6271.07
+1413,20250301,1,Financing,Dividends paid,0.00
+1414,20250301,2,Operating,Customer receipts,286474.60
+1415,20250301,2,Operating,Supplier payments,-194356.24
+1416,20250301,2,Operating,Operating expense payments,-54186.76
+1417,20250301,2,Operating,Interest paid,-364.71
+1418,20250301,2,Operating,Tax paid,-9088.60
+1419,20250301,2,Investing,Capital expenditure,-5220.21
+1420,20250301,2,Financing,Debt proceeds,0.00
+1421,20250301,2,Financing,Debt principal repayments,-2319.06
+1422,20250301,2,Financing,Dividends paid,0.00
+1423,20250301,3,Operating,Customer receipts,388307.35
+1424,20250301,3,Operating,Supplier payments,-268463.06
+1425,20250301,3,Operating,Operating expense payments,-74058.54
+1426,20250301,3,Operating,Interest paid,-584.76
+1427,20250301,3,Operating,Tax paid,-13454.04
+1428,20250301,3,Investing,Capital expenditure,-7237.34
+1429,20250301,3,Financing,Debt proceeds,0.00
+1430,20250301,3,Financing,Debt principal repayments,-2951.38
+1431,20250301,3,Financing,Dividends paid,0.00
+1432,20250301,4,Operating,Customer receipts,457815.26
+1433,20250301,4,Operating,Supplier payments,-331595.67
+1434,20250301,4,Operating,Operating expense payments,-87994.16
+1435,20250301,4,Operating,Interest paid,-1094.25
+1436,20250301,4,Operating,Tax paid,-9938.59
+1437,20250301,4,Investing,Capital expenditure,-8333.68
+1438,20250301,4,Financing,Debt proceeds,0.00
+1439,20250301,4,Financing,Debt principal repayments,-3425.62
+1440,20250301,4,Financing,Dividends paid,0.00
+1441,20250301,5,Operating,Customer receipts,481825.09
+1442,20250301,5,Operating,Supplier payments,-339322.88
+1443,20250301,5,Operating,Operating expense payments,-92188.28
+1444,20250301,5,Operating,Interest paid,-1376.41
+1445,20250301,5,Operating,Tax paid,-15044.85
+1446,20250301,5,Investing,Capital expenditure,-9053.68
+1447,20250301,5,Financing,Debt proceeds,0.00
+1448,20250301,5,Financing,Debt principal repayments,-4057.94
+1449,20250301,5,Financing,Dividends paid,0.00
+1450,20250301,6,Operating,Customer receipts,301234.79
+1451,20250301,6,Operating,Supplier payments,-213779.03
+1452,20250301,6,Operating,Operating expense payments,-57534.36
+1453,20250301,6,Operating,Interest paid,-309.69
+1454,20250301,6,Operating,Tax paid,-9834.98
+1455,20250301,6,Investing,Capital expenditure,-5651.09
+1456,20250301,6,Financing,Debt proceeds,0.00
+1457,20250301,6,Financing,Debt principal repayments,-2160.98
+1458,20250301,6,Financing,Dividends paid,0.00
+1459,20250401,1,Operating,Customer receipts,774167.69
+1460,20250401,1,Operating,Supplier payments,-521818.10
+1461,20250401,1,Operating,Operating expense payments,-140732.54
+1462,20250401,1,Operating,Interest paid,-1702.42
+1463,20250401,1,Operating,Tax paid,-23568.84
+1464,20250401,1,Investing,Capital expenditure,-13903.19
+1465,20250401,1,Financing,Debt proceeds,0.00
+1466,20250401,1,Financing,Debt principal repayments,-6448.26
+1467,20250401,1,Financing,Dividends paid,0.00
+1468,20250401,2,Operating,Customer receipts,295159.48
+1469,20250401,2,Operating,Supplier payments,-200398.82
+1470,20250401,2,Operating,Operating expense payments,-54850.89
+1471,20250401,2,Operating,Interest paid,-350.79
+1472,20250401,2,Operating,Tax paid,-8902.92
+1473,20250401,2,Investing,Capital expenditure,-5326.72
+1474,20250401,2,Financing,Debt proceeds,0.00
+1475,20250401,2,Financing,Debt principal repayments,-2365.96
+1476,20250401,2,Financing,Dividends paid,0.00
+1477,20250401,3,Operating,Customer receipts,315626.05
+1478,20250401,3,Operating,Supplier payments,-202637.65
+1479,20250401,3,Operating,Operating expense payments,-56629.86
+1480,20250401,3,Operating,Interest paid,-567.05
+1481,20250401,3,Operating,Tax paid,-9351.03
+1482,20250401,3,Investing,Capital expenditure,-5448.75
+1483,20250401,3,Financing,Debt proceeds,0.00
+1484,20250401,3,Financing,Debt principal repayments,-3019.13
+1485,20250401,3,Financing,Dividends paid,0.00
+1486,20250401,4,Operating,Customer receipts,416744.83
+1487,20250401,4,Operating,Supplier payments,-292800.21
+1488,20250401,4,Operating,Operating expense payments,-77998.24
+1489,20250401,4,Operating,Interest paid,-1073.70
+1490,20250401,4,Operating,Tax paid,-7653.18
+1491,20250401,4,Investing,Capital expenditure,-7377.04
+1492,20250401,4,Financing,Debt proceeds,0.00
+1493,20250401,4,Financing,Debt principal repayments,-3509.00
+1494,20250401,4,Financing,Dividends paid,0.00
+1495,20250401,5,Operating,Customer receipts,514162.16
+1496,20250401,5,Operating,Supplier payments,-349780.10
+1497,20250401,5,Operating,Operating expense payments,-92033.35
+1498,20250401,5,Operating,Interest paid,-1352.06
+1499,20250401,5,Operating,Tax paid,-17004.16
+1500,20250401,5,Investing,Capital expenditure,-9299.09
+1501,20250401,5,Financing,Debt proceeds,0.00
+1502,20250401,5,Financing,Debt principal repayments,-4162.17
+1503,20250401,5,Financing,Dividends paid,0.00
+1504,20250401,6,Operating,Customer receipts,297237.21
+1505,20250401,6,Operating,Supplier payments,-196630.71
+1506,20250401,6,Operating,Operating expense payments,-54400.34
+1507,20250401,6,Operating,Interest paid,-296.73
+1508,20250401,6,Operating,Tax paid,-9735.32
+1509,20250401,6,Investing,Capital expenditure,-5284.24
+1510,20250401,6,Financing,Debt proceeds,0.00
+1511,20250401,6,Financing,Debt principal repayments,-2202.67
+1512,20250401,6,Financing,Dividends paid,0.00
+1513,20250501,1,Operating,Customer receipts,758551.73
+1514,20250501,1,Operating,Supplier payments,-506543.71
+1515,20250501,1,Operating,Operating expense payments,-138321.93
+1516,20250501,1,Operating,Interest paid,-1663.74
+1517,20250501,1,Operating,Tax paid,-22565.00
+1518,20250501,1,Investing,Capital expenditure,-13616.69
+1519,20250501,1,Financing,Debt proceeds,0.00
+1520,20250501,1,Financing,Debt principal repayments,-6743.57
+1521,20250501,1,Financing,Dividends paid,-11331.56
+1522,20250501,2,Operating,Customer receipts,322458.46
+1523,20250501,2,Operating,Supplier payments,-215765.88
+1524,20250501,2,Operating,Operating expense payments,-62534.57
+1525,20250501,2,Operating,Interest paid,-336.60
+1526,20250501,2,Operating,Tax paid,-10545.39
+1527,20250501,2,Investing,Capital expenditure,-5875.61
+1528,20250501,2,Financing,Debt proceeds,0.00
+1529,20250501,2,Financing,Debt principal repayments,-2444.13
+1530,20250501,2,Financing,Dividends paid,-5295.62
+1531,20250501,3,Operating,Customer receipts,355169.93
+1532,20250501,3,Operating,Supplier payments,-241157.71
+1533,20250501,3,Operating,Operating expense payments,-66950.62
+1534,20250501,3,Operating,Interest paid,-548.94
+1535,20250501,3,Operating,Tax paid,-10772.31
+1536,20250501,3,Investing,Capital expenditure,-6534.16
+1537,20250501,3,Financing,Debt proceeds,0.00
+1538,20250501,3,Financing,Debt principal repayments,-3132.04
+1539,20250501,3,Financing,Dividends paid,-5409.57
+1540,20250501,4,Operating,Customer receipts,419728.52
+1541,20250501,4,Operating,Supplier payments,-295957.26
+1542,20250501,4,Operating,Operating expense payments,-82714.23
+1543,20250501,4,Operating,Interest paid,-1052.64
+1544,20250501,4,Operating,Tax paid,-7711.34
+1545,20250501,4,Investing,Capital expenditure,-7581.72
+1546,20250501,4,Financing,Debt proceeds,0.00
+1547,20250501,4,Financing,Debt principal repayments,-3647.98
+1548,20250501,4,Financing,Dividends paid,-3872.43
+1549,20250501,5,Operating,Customer receipts,561719.37
+1550,20250501,5,Operating,Supplier payments,-381327.02
+1551,20250501,5,Operating,Operating expense payments,-102652.99
+1552,20250501,5,Operating,Interest paid,-1327.09
+1553,20250501,5,Operating,Tax paid,-18883.08
+1554,20250501,5,Investing,Capital expenditure,-10289.16
+1555,20250501,5,Financing,Debt proceeds,0.00
+1556,20250501,5,Financing,Debt principal repayments,-4335.89
+1557,20250501,5,Financing,Dividends paid,-9482.59
+1558,20250501,6,Operating,Customer receipts,284835.76
+1559,20250501,6,Operating,Supplier payments,-184215.24
+1560,20250501,6,Operating,Operating expense payments,-52398.46
+1561,20250501,6,Operating,Interest paid,-283.51
+1562,20250501,6,Operating,Tax paid,-9467.47
+1563,20250501,6,Investing,Capital expenditure,-5092.54
+1564,20250501,6,Financing,Debt proceeds,0.00
+1565,20250501,6,Financing,Debt principal repayments,-2272.15
+1566,20250501,6,Financing,Dividends paid,-4754.32
+1567,20250601,1,Operating,Customer receipts,829659.54
+1568,20250601,1,Operating,Supplier payments,-560281.46
+1569,20250601,1,Operating,Operating expense payments,-153148.97
+1570,20250601,1,Operating,Interest paid,-1623.27
+1571,20250601,1,Operating,Tax paid,-26835.24
+1572,20250601,1,Investing,Capital expenditure,-15130.69
+1573,20250601,1,Financing,Debt proceeds,0.00
+1574,20250601,1,Financing,Debt principal repayments,-6920.76
+1575,20250601,1,Financing,Dividends paid,0.00
+1576,20250601,2,Operating,Customer receipts,277274.28
+1577,20250601,2,Operating,Supplier payments,-179519.23
+1578,20250601,2,Operating,Operating expense payments,-48135.22
+1579,20250601,2,Operating,Interest paid,-321.93
+1580,20250601,2,Operating,Tax paid,-8753.99
+1581,20250601,2,Investing,Capital expenditure,-4858.74
+1582,20250601,2,Financing,Debt proceeds,0.00
+1583,20250601,2,Financing,Debt principal repayments,-2491.04
+1584,20250601,2,Financing,Dividends paid,0.00
+1585,20250601,3,Operating,Customer receipts,360672.23
+1586,20250601,3,Operating,Supplier payments,-235696.19
+1587,20250601,3,Operating,Operating expense payments,-67642.13
+1588,20250601,3,Operating,Interest paid,-530.15
+1589,20250601,3,Operating,Tax paid,-12662.93
+1590,20250601,3,Investing,Capital expenditure,-6485.82
+1591,20250601,3,Financing,Debt proceeds,0.00
+1592,20250601,3,Financing,Debt principal repayments,-3199.79
+1593,20250601,3,Financing,Dividends paid,0.00
+1594,20250601,4,Operating,Customer receipts,434236.80
+1595,20250601,4,Operating,Supplier payments,-310534.61
+1596,20250601,4,Operating,Operating expense payments,-85783.85
+1597,20250601,4,Operating,Interest paid,-1030.75
+1598,20250601,4,Operating,Tax paid,-7929.65
+1599,20250601,4,Investing,Capital expenditure,-7851.31
+1600,20250601,4,Financing,Debt proceeds,0.00
+1601,20250601,4,Financing,Debt principal repayments,-3731.36
+1602,20250601,4,Financing,Dividends paid,0.00
+1603,20250601,5,Operating,Customer receipts,519225.57
+1604,20250601,5,Operating,Supplier payments,-340495.01
+1605,20250601,5,Operating,Operating expense payments,-97791.67
+1606,20250601,5,Operating,Interest paid,-1301.07
+1607,20250601,5,Operating,Tax paid,-14344.44
+1608,20250601,5,Investing,Capital expenditure,-9139.04
+1609,20250601,5,Financing,Debt proceeds,0.00
+1610,20250601,5,Financing,Debt principal repayments,-4440.11
+1611,20250601,5,Financing,Dividends paid,0.00
+1612,20250601,6,Operating,Customer receipts,295233.42
+1613,20250601,6,Operating,Supplier payments,-196423.13
+1614,20250601,6,Operating,Operating expense payments,-53102.79
+1615,20250601,6,Operating,Interest paid,-269.88
+1616,20250601,6,Operating,Tax paid,-10358.25
+1617,20250601,6,Investing,Capital expenditure,-5362.86
+1618,20250601,6,Financing,Debt proceeds,0.00
+1619,20250601,6,Financing,Debt principal repayments,-2313.85
+1620,20250601,6,Financing,Dividends paid,0.00
+1621,20250701,1,Operating,Customer receipts,835435.30
+1622,20250701,1,Operating,Supplier payments,-564030.89
+1623,20250701,1,Operating,Operating expense payments,-149998.52
+1624,20250701,1,Operating,Interest paid,-1581.75
+1625,20250701,1,Operating,Tax paid,-25879.94
+1626,20250701,1,Investing,Capital expenditure,-15023.96
+1627,20250701,1,Financing,Debt proceeds,0.00
+1628,20250701,1,Financing,Debt principal repayments,-7038.89
+1629,20250701,1,Financing,Dividends paid,0.00
+1630,20250701,2,Operating,Customer receipts,303012.62
+1631,20250701,2,Operating,Supplier payments,-211057.95
+1632,20250701,2,Operating,Operating expense payments,-55685.06
+1633,20250701,2,Operating,Interest paid,-306.98
+1634,20250701,2,Operating,Tax paid,-8369.77
+1635,20250701,2,Investing,Capital expenditure,-5543.21
+1636,20250701,2,Financing,Debt proceeds,0.00
+1637,20250701,2,Financing,Debt principal repayments,-2522.30
+1638,20250701,2,Financing,Dividends paid,0.00
+1639,20250701,3,Operating,Customer receipts,420656.03
+1640,20250701,3,Operating,Supplier payments,-288621.72
+1641,20250701,3,Operating,Operating expense payments,-76932.49
+1642,20250701,3,Operating,Interest paid,-510.95
+1643,20250701,3,Operating,Tax paid,-14046.58
+1644,20250701,3,Investing,Capital expenditure,-7734.08
+1645,20250701,3,Financing,Debt proceeds,0.00
+1646,20250701,3,Financing,Debt principal repayments,-3244.96
+1647,20250701,3,Financing,Dividends paid,0.00
+1648,20250701,4,Operating,Customer receipts,462783.51
+1649,20250701,4,Operating,Supplier payments,-328397.23
+1650,20250701,4,Operating,Operating expense payments,-95491.79
+1651,20250701,4,Operating,Interest paid,-1008.37
+1652,20250701,4,Operating,Tax paid,-8786.39
+1653,20250701,4,Investing,Capital expenditure,-8401.65
+1654,20250701,4,Financing,Debt proceeds,0.00
+1655,20250701,4,Financing,Debt principal repayments,-3786.95
+1656,20250701,4,Financing,Dividends paid,0.00
+1657,20250701,5,Operating,Customer receipts,546997.71
+1658,20250701,5,Operating,Supplier payments,-362796.19
+1659,20250701,5,Operating,Operating expense payments,-105750.78
+1660,20250701,5,Operating,Interest paid,-1274.43
+1661,20250701,5,Operating,Tax paid,-17735.88
+1662,20250701,5,Investing,Capital expenditure,-10001.14
+1663,20250701,5,Financing,Debt proceeds,0.00
+1664,20250701,5,Financing,Debt principal repayments,-4509.60
+1665,20250701,5,Financing,Dividends paid,0.00
+1666,20250701,6,Operating,Customer receipts,314167.31
+1667,20250701,6,Operating,Supplier payments,-210464.55
+1668,20250701,6,Operating,Operating expense payments,-58512.76
+1669,20250701,6,Operating,Interest paid,-255.99
+1670,20250701,6,Operating,Tax paid,-10809.57
+1671,20250701,6,Investing,Capital expenditure,-5719.14
+1672,20250701,6,Financing,Debt proceeds,0.00
+1673,20250701,6,Financing,Debt principal repayments,-2341.64
+1674,20250701,6,Financing,Dividends paid,0.00
+1675,20250801,1,Operating,Customer receipts,813141.15
+1676,20250801,1,Operating,Supplier payments,-638178.39
+1677,20250801,1,Operating,Operating expense payments,-152918.79
+1678,20250801,1,Operating,Interest paid,-1539.52
+1679,20250801,1,Operating,Tax paid,-23379.02
+1680,20250801,1,Investing,Capital expenditure,-28347.38
+1681,20250801,1,Financing,Debt proceeds,0.00
+1682,20250801,1,Financing,Debt principal repayments,-6920.76
+1683,20250801,1,Financing,Dividends paid,0.00
+1684,20250801,2,Operating,Customer receipts,312651.51
+1685,20250801,2,Operating,Supplier payments,-248335.92
+1686,20250801,2,Operating,Operating expense payments,-58159.64
+1687,20250801,2,Operating,Interest paid,-291.85
+1688,20250801,2,Operating,Tax paid,-9822.86
+1689,20250801,2,Investing,Capital expenditure,-10967.36
+1690,20250801,2,Financing,Debt proceeds,0.00
+1691,20250801,2,Financing,Debt principal repayments,-2491.04
+1692,20250801,2,Financing,Dividends paid,0.00
+1693,20250801,3,Operating,Customer receipts,421004.48
+1694,20250801,3,Operating,Supplier payments,-335544.63
+1695,20250801,3,Operating,Operating expense payments,-77565.72
+1696,20250801,3,Operating,Interest paid,-491.48
+1697,20250801,3,Operating,Tax paid,-12811.46
+1698,20250801,3,Investing,Capital expenditure,-14689.83
+1699,20250801,3,Financing,Debt proceeds,0.00
+1700,20250801,3,Financing,Debt principal repayments,-3199.79
+1701,20250801,3,Financing,Dividends paid,0.00
+1702,20250801,4,Operating,Customer receipts,444532.84
+1703,20250801,4,Operating,Supplier payments,-364639.96
+1704,20250801,4,Operating,Operating expense payments,-89297.50
+1705,20250801,4,Operating,Interest paid,-985.65
+1706,20250801,4,Operating,Tax paid,-8284.90
+1707,20250801,4,Investing,Capital expenditure,-15442.41
+1708,20250801,4,Financing,Debt proceeds,0.00
+1709,20250801,4,Financing,Debt principal repayments,-3731.36
+1710,20250801,4,Financing,Dividends paid,0.00
+1711,20250801,5,Operating,Customer receipts,584499.02
+1712,20250801,5,Operating,Supplier payments,-463862.67
+1713,20250801,5,Operating,Operating expense payments,-108784.45
+1714,20250801,5,Operating,Interest paid,-1247.37
+1715,20250801,5,Operating,Tax paid,-19094.49
+1716,20250801,5,Investing,Capital expenditure,-20679.35
+1717,20250801,5,Financing,Debt proceeds,0.00
+1718,20250801,5,Financing,Debt principal repayments,-4440.11
+1719,20250801,5,Financing,Dividends paid,0.00
+1720,20250801,6,Operating,Customer receipts,304309.37
+1721,20250801,6,Operating,Supplier payments,-242606.07
+1722,20250801,6,Operating,Operating expense payments,-54957.34
+1723,20250801,6,Operating,Interest paid,-241.94
+1724,20250801,6,Operating,Tax paid,-8669.31
+1725,20250801,6,Investing,Capital expenditure,-10547.72
+1726,20250801,6,Financing,Debt proceeds,0.00
+1727,20250801,6,Financing,Debt principal repayments,-2313.85
+1728,20250801,6,Financing,Dividends paid,0.00
+1729,20250901,1,Operating,Customer receipts,813752.16
+1730,20250901,1,Operating,Supplier payments,-566850.30
+1731,20250901,1,Operating,Operating expense payments,-151425.51
+1732,20250901,1,Operating,Interest paid,-1497.99
+1733,20250901,1,Operating,Tax paid,-25308.80
+1734,20250901,1,Investing,Capital expenditure,-14657.83
+1735,20250901,1,Financing,Debt proceeds,0.00
+1736,20250901,1,Financing,Debt principal repayments,-6566.38
+1737,20250901,1,Financing,Dividends paid,0.00
+1738,20250901,2,Operating,Customer receipts,347564.18
+1739,20250901,2,Operating,Supplier payments,-247880.16
+1740,20250901,2,Operating,Operating expense payments,-64925.79
+1741,20250901,2,Operating,Interest paid,-276.90
+1742,20250901,2,Operating,Tax paid,-12007.11
+1743,20250901,2,Investing,Capital expenditure,-6348.17
+1744,20250901,2,Financing,Debt proceeds,0.00
+1745,20250901,2,Financing,Debt principal repayments,-2397.23
+1746,20250901,2,Financing,Dividends paid,0.00
+1747,20250901,3,Operating,Customer receipts,371033.69
+1748,20250901,3,Operating,Supplier payments,-244727.90
+1749,20250901,3,Operating,Operating expense payments,-68853.96
+1750,20250901,3,Operating,Interest paid,-472.28
+1751,20250901,3,Operating,Tax paid,-11464.96
+1752,20250901,3,Investing,Capital expenditure,-6547.69
+1753,20250901,3,Financing,Debt proceeds,0.00
+1754,20250901,3,Financing,Debt principal repayments,-3064.29
+1755,20250901,3,Financing,Dividends paid,0.00
+1756,20250901,4,Operating,Customer receipts,435932.44
+1757,20250901,4,Operating,Supplier payments,-325598.50
+1758,20250901,4,Operating,Operating expense payments,-86768.62
+1759,20250901,4,Operating,Interest paid,-963.26
+1760,20250901,4,Operating,Tax paid,-7195.61
+1761,20250901,4,Investing,Capital expenditure,-7832.58
+1762,20250901,4,Financing,Debt proceeds,0.00
+1763,20250901,4,Financing,Debt principal repayments,-3564.59
+1764,20250901,4,Financing,Dividends paid,0.00
+1765,20250901,5,Operating,Customer receipts,508685.33
+1766,20250901,5,Operating,Supplier payments,-331758.32
+1767,20250901,5,Operating,Operating expense payments,-89665.88
+1768,20250901,5,Operating,Interest paid,-1220.73
+1769,20250901,5,Operating,Tax paid,-15760.15
+1770,20250901,5,Investing,Capital expenditure,-8831.73
+1771,20250901,5,Financing,Debt proceeds,0.00
+1772,20250901,5,Financing,Debt principal repayments,-4231.66
+1773,20250901,5,Financing,Dividends paid,0.00
+1774,20250901,6,Operating,Customer receipts,270994.06
+1775,20250901,6,Operating,Supplier payments,-179533.05
+1776,20250901,6,Operating,Operating expense payments,-48777.12
+1777,20250901,6,Operating,Interest paid,-228.06
+1778,20250901,6,Operating,Tax paid,-8351.29
+1779,20250901,6,Investing,Capital expenditure,-4757.90
+1780,20250901,6,Financing,Debt proceeds,0.00
+1781,20250901,6,Financing,Debt principal repayments,-2230.46
+1782,20250901,6,Financing,Dividends paid,0.00
+1783,20251001,1,Operating,Customer receipts,850309.74
+1784,20251001,1,Operating,Supplier payments,-471990.72
+1785,20251001,1,Operating,Operating expense payments,-161274.12
+1786,20251001,1,Operating,Interest paid,-1458.59
+1787,20251001,1,Operating,Tax paid,-26485.84
+1788,20251001,1,Investing,Capital expenditure,-15402.36
+1789,20251001,1,Financing,Debt proceeds,0.00
+1790,20251001,1,Financing,Debt principal repayments,-7275.14
+1791,20251001,1,Financing,Dividends paid,0.00
+1792,20251001,2,Operating,Customer receipts,292198.97
+1793,20251001,2,Operating,Supplier payments,-149643.32
+1794,20251001,2,Operating,Operating expense payments,-50181.90
+1795,20251001,2,Operating,Interest paid,-262.52
+1796,20251001,2,Operating,Tax paid,-9057.55
+1797,20251001,2,Investing,Capital expenditure,-5096.92
+1798,20251001,2,Financing,Debt proceeds,0.00
+1799,20251001,2,Financing,Debt principal repayments,-2584.84
+1800,20251001,2,Financing,Dividends paid,0.00
+1801,20251001,3,Operating,Customer receipts,445794.92
+1802,20251001,3,Operating,Supplier payments,-261744.75
+1803,20251001,3,Operating,Operating expense payments,-85944.62
+1804,20251001,3,Operating,Interest paid,-453.89
+1805,20251001,3,Operating,Tax paid,-13948.46
+1806,20251001,3,Investing,Capital expenditure,-8244.95
+1807,20251001,3,Financing,Debt proceeds,0.00
+1808,20251001,3,Financing,Debt principal repayments,-3335.29
+1809,20251001,3,Financing,Dividends paid,0.00
+1810,20251001,4,Operating,Customer receipts,480824.56
+1811,20251001,4,Operating,Supplier payments,-288783.14
+1812,20251001,4,Operating,Operating expense payments,-96604.49
+1813,20251001,4,Operating,Interest paid,-941.87
+1814,20251001,4,Operating,Tax paid,-9777.08
+1815,20251001,4,Investing,Capital expenditure,-8777.71
+1816,20251001,4,Financing,Debt proceeds,0.00
+1817,20251001,4,Financing,Debt principal repayments,-3898.12
+1818,20251001,4,Financing,Dividends paid,0.00
+1819,20251001,5,Operating,Customer receipts,509448.28
+1820,20251001,5,Operating,Supplier payments,-279280.12
+1821,20251001,5,Operating,Operating expense payments,-98428.29
+1822,20251001,5,Operating,Interest paid,-1195.34
+1823,20251001,5,Operating,Tax paid,-14306.48
+1824,20251001,5,Investing,Capital expenditure,-9244.34
+1825,20251001,5,Financing,Debt proceeds,0.00
+1826,20251001,5,Financing,Debt principal repayments,-4648.57
+1827,20251001,5,Financing,Dividends paid,0.00
+1828,20251001,6,Operating,Customer receipts,233133.33
+1829,20251001,6,Operating,Supplier payments,-117266.81
+1830,20251001,6,Operating,Operating expense payments,-41350.74
+1831,20251001,6,Operating,Interest paid,-214.68
+1832,20251001,6,Operating,Tax paid,-6397.53
+1833,20251001,6,Investing,Capital expenditure,-4073.14
+1834,20251001,6,Financing,Debt proceeds,0.00
+1835,20251001,6,Financing,Debt principal repayments,-2397.23
+1836,20251001,6,Financing,Dividends paid,0.00
+1837,20251101,1,Operating,Customer receipts,1103395.13
+1838,20251101,1,Operating,Supplier payments,-823984.26
+1839,20251101,1,Operating,Operating expense payments,-211665.92
+1840,20251101,1,Operating,Interest paid,-1414.94
+1841,20251101,1,Operating,Tax paid,-18516.83
+1842,20251101,1,Investing,Capital expenditure,-20527.36
+1843,20251101,1,Financing,Debt proceeds,0.00
+1844,20251101,1,Financing,Debt principal repayments,-9174.85
+1845,20251101,1,Financing,Dividends paid,-9298.67
+1846,20251101,2,Operating,Customer receipts,353601.75
+1847,20251101,2,Operating,Supplier payments,-256452.77
+1848,20251101,2,Operating,Operating expense payments,-66210.60
+1849,20251101,2,Operating,Interest paid,-247.01
+1850,20251101,2,Operating,Tax paid,-6013.32
+1851,20251101,2,Investing,Capital expenditure,-6554.29
+1852,20251101,2,Financing,Debt proceeds,0.00
+1853,20251101,2,Financing,Debt principal repayments,-3030.25
+1854,20251101,2,Financing,Dividends paid,-3019.73
+1855,20251101,3,Operating,Customer receipts,506901.70
+1856,20251101,3,Operating,Supplier payments,-373389.70
+1857,20251101,3,Operating,Operating expense payments,-90102.65
+1858,20251101,3,Operating,Interest paid,-433.88
+1859,20251101,3,Operating,Tax paid,-9741.10
+1860,20251101,3,Investing,Capital expenditure,-9255.62
+1861,20251101,3,Financing,Debt proceeds,0.00
+1862,20251101,3,Financing,Debt principal repayments,-4013.38
+1863,20251101,3,Financing,Dividends paid,-4891.73
+1864,20251101,4,Operating,Customer receipts,628198.61
+1865,20251101,4,Operating,Supplier payments,-491601.88
+1866,20251101,4,Operating,Operating expense payments,-128093.95
+1867,20251101,4,Operating,Interest paid,-918.48
+1868,20251101,4,Operating,Tax paid,-4047.70
+1869,20251101,4,Investing,Capital expenditure,-11685.60
+1870,20251101,4,Financing,Debt proceeds,0.00
+1871,20251101,4,Financing,Debt principal repayments,-4750.74
+1872,20251101,4,Financing,Dividends paid,-2032.65
+1873,20251101,5,Operating,Customer receipts,701885.20
+1874,20251101,5,Operating,Supplier payments,-533693.19
+1875,20251101,5,Operating,Operating expense payments,-134433.85
+1876,20251101,5,Operating,Interest paid,-1167.45
+1877,20251101,5,Operating,Tax paid,-14298.79
+1878,20251101,5,Investing,Capital expenditure,-13377.99
+1879,20251101,5,Financing,Debt proceeds,0.00
+1880,20251101,5,Financing,Debt principal repayments,-5733.87
+1881,20251101,5,Financing,Dividends paid,-7180.48
+1882,20251101,6,Operating,Customer receipts,326502.98
+1883,20251101,6,Operating,Supplier payments,-244865.49
+1884,20251101,6,Operating,Operating expense payments,-65593.64
+1885,20251101,6,Operating,Interest paid,-200.29
+1886,20251101,6,Operating,Tax paid,-6616.49
+1887,20251101,6,Investing,Capital expenditure,-6273.03
+1888,20251101,6,Financing,Debt proceeds,0.00
+1889,20251101,6,Financing,Debt principal repayments,-2784.46
+1890,20251101,6,Financing,Dividends paid,-3322.63
+1891,20251201,1,Operating,Customer receipts,1152928.61
+1892,20251201,1,Operating,Supplier payments,-874848.84
+1893,20251201,1,Operating,Operating expense payments,-212104.23
+1894,20251201,1,Operating,Interest paid,-1359.89
+1895,20251201,1,Operating,Tax paid,-18134.56
+1896,20251201,1,Investing,Capital expenditure,-20786.39
+1897,20251201,1,Financing,Debt proceeds,0.00
+1898,20251201,1,Financing,Debt principal repayments,-10091.38
+1899,20251201,1,Financing,Dividends paid,0.00
+1900,20251201,2,Operating,Customer receipts,423997.81
+1901,20251201,2,Operating,Supplier payments,-326659.16
+1902,20251201,2,Operating,Operating expense payments,-77745.57
+1903,20251201,2,Operating,Interest paid,-228.83
+1904,20251201,2,Operating,Tax paid,-7843.66
+1905,20251201,2,Investing,Capital expenditure,-7792.99
+1906,20251201,2,Financing,Debt proceeds,0.00
+1907,20251201,2,Financing,Debt principal repayments,-3272.86
+1908,20251201,2,Financing,Dividends paid,0.00
+1909,20251201,3,Operating,Customer receipts,458696.90
+1910,20251201,3,Operating,Supplier payments,-332322.84
+1911,20251201,3,Operating,Operating expense payments,-86448.25
+1912,20251201,3,Operating,Interest paid,-409.80
+1913,20251201,3,Operating,Tax paid,-6852.74
+1914,20251201,3,Investing,Capital expenditure,-8107.26
+1915,20251201,3,Financing,Debt proceeds,0.00
+1916,20251201,3,Financing,Debt principal repayments,-4363.82
+1917,20251201,3,Financing,Dividends paid,0.00
+1918,20251201,4,Operating,Customer receipts,655027.63
+1919,20251201,4,Operating,Supplier payments,-517056.43
+1920,20251201,4,Operating,Operating expense payments,-129766.35
+1921,20251201,4,Operating,Interest paid,-889.98
+1922,20251201,4,Operating,Tax paid,-3661.46
+1923,20251201,4,Investing,Capital expenditure,-11806.17
+1924,20251201,4,Financing,Debt proceeds,0.00
+1925,20251201,4,Financing,Debt principal repayments,-5182.05
+1926,20251201,4,Financing,Dividends paid,0.00
+1927,20251201,5,Operating,Customer receipts,793487.51
+1928,20251201,5,Operating,Supplier payments,-605074.02
+1929,20251201,5,Operating,Operating expense payments,-146200.24
+1930,20251201,5,Operating,Interest paid,-1133.05
+1931,20251201,5,Operating,Tax paid,-14754.32
+1932,20251201,5,Investing,Capital expenditure,-14481.39
+1933,20251201,5,Financing,Debt proceeds,0.00
+1934,20251201,5,Financing,Debt principal repayments,-6273.01
+1935,20251201,5,Financing,Dividends paid,0.00
+1936,20251201,6,Operating,Customer receipts,364031.97
+1937,20251201,6,Operating,Supplier payments,-281704.17
+1938,20251201,6,Operating,Operating expense payments,-66031.23
+1939,20251201,6,Operating,Interest paid,-183.59
+1940,20251201,6,Operating,Tax paid,-5912.62
+1941,20251201,6,Investing,Capital expenditure,-6613.94
+1942,20251201,6,Financing,Debt proceeds,0.00
+1943,20251201,6,Financing,Debt principal repayments,-3000.12
+1944,20251201,6,Financing,Dividends paid,0.00

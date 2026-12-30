@@ -1,0 +1,12 @@
+AccountKey,AccountName,PLGroup,SortOrder
+100,Product sales,Revenue,1
+200,Cost of goods sold,COGS,2
+310,Payroll,Operating Expenses,3
+320,Rent & utilities,Operating Expenses,4
+330,Marketing & advertising,Operating Expenses,5
+340,Freight & fulfilment,Operating Expenses,6
+350,Technology & software,Operating Expenses,7
+360,Professional & admin fees,Operating Expenses,8
+400,Depreciation,Depreciation,9
+500,Interest expense,Interest,10
+600,Income tax,Tax,11

@@ -1,0 +1,52 @@
+ProductKey,SKU,ProductName,Category,BaseListPriceGBP,BaseCostRate
+0,N/A,Not allocated,Corporate overhead,0.0000,0.0000
+1,SKU001,Wireless Earbuds,Electronics,72.3900,0.7520
+2,SKU002,Bluetooth Speaker,Electronics,75.5200,0.7262
+3,SKU003,Smart Watch,Electronics,75.7700,0.7590
+4,SKU004,Portable Charger,Electronics,77.4000,0.6870
+5,SKU005,USB-C Hub,Electronics,23.1400,0.6162
+6,SKU006,Desk Monitor,Electronics,43.0900,0.7513
+7,SKU007,Webcam,Electronics,121.8200,0.6086
+8,SKU008,Keyboard,Electronics,32.8700,0.6373
+9,SKU009,Gaming Mouse,Electronics,72.8400,0.6165
+10,SKU010,Tablet Stand,Electronics,109.1100,0.7113
+11,SKU011,Table Lamp,Home & Living,10.1900,0.5098
+12,SKU012,Cotton Bedding,Home & Living,32.4100,0.4591
+13,SKU013,Ceramic Dinner Set,Home & Living,84.0800,0.6154
+14,SKU014,Storage Basket,Home & Living,46.4900,0.5738
+15,SKU015,Throw Blanket,Home & Living,60.0500,0.5271
+16,SKU016,Kitchen Scale,Home & Living,56.0600,0.6715
+17,SKU017,Cookware Set,Home & Living,11.7800,0.6207
+18,SKU018,Water Filter,Home & Living,16.0400,0.5805
+19,SKU019,Desk Chair,Home & Living,70.6400,0.6067
+20,SKU020,Scented Candle,Home & Living,71.0300,0.7063
+21,SKU021,Everyday T-Shirt,Apparel,45.0500,0.5987
+22,SKU022,Denim Jeans,Apparel,14.4900,0.4735
+23,SKU023,Hoodie,Apparel,37.0100,0.5887
+24,SKU024,Rain Jacket,Apparel,14.3600,0.4965
+25,SKU025,Wool Jumper,Apparel,84.4700,0.6756
+26,SKU026,Sports Leggings,Apparel,62.1100,0.6164
+27,SKU027,Cotton Socks,Apparel,64.7000,0.6081
+28,SKU028,Polo Shirt,Apparel,69.9100,0.5971
+29,SKU029,Winter Coat,Apparel,29.9400,0.5882
+30,SKU030,Casual Trainers,Apparel,11.6700,0.5238
+31,SKU031,Face Cleanser,Beauty & Wellness,10.0100,0.5610
+32,SKU032,Moisturiser,Beauty & Wellness,41.6600,0.6882
+33,SKU033,Body Lotion,Beauty & Wellness,70.0400,0.5250
+34,SKU034,Shampoo,Beauty & Wellness,26.6300,0.4907
+35,SKU035,Conditioner,Beauty & Wellness,52.1700,0.5581
+36,SKU036,Serum,Beauty & Wellness,30.1800,0.5436
+37,SKU037,Bath Set,Beauty & Wellness,40.8000,0.4482
+38,SKU038,Electric Toothbrush,Beauty & Wellness,62.8500,0.4957
+39,SKU039,Yoga Mat,Beauty & Wellness,80.1800,0.5618
+40,SKU040,Reusable Bottle,Beauty & Wellness,80.0300,0.6445
+41,SKU041,Camping Chair,Outdoor & Leisure,19.0800,0.5988
+42,SKU042,Travel Backpack,Outdoor & Leisure,73.5900,0.6554
+43,SKU043,Insulated Flask,Outdoor & Leisure,10.1500,0.5400
+44,SKU044,Picnic Set,Outdoor & Leisure,59.6200,0.6222
+45,SKU045,Hiking Poles,Outdoor & Leisure,10.3400,0.5342
+46,SKU046,Fitness Bands,Outdoor & Leisure,77.3400,0.4721
+47,SKU047,Duffle Bag,Outdoor & Leisure,37.3300,0.4348
+48,SKU048,Bike Helmet,Outdoor & Leisure,35.0100,0.4340
+49,SKU049,Garden Lantern,Outdoor & Leisure,75.5800,0.6405
+50,SKU050,Travel Adapter,Outdoor & Leisure,53.2000,0.7198
